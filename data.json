@@ -1,0 +1,169 @@
+{
+  "updated": "2026-12-17T17:22:57.570497+00:00",
+  "rates": [
+    {
+      "name": "Fed funds target (upper)",
+      "value": 4.25,
+      "date": "2026-12-17",
+      "monthAgo": 4.0
+    },
+    {
+      "name": "Prime rate",
+      "value": 7.25,
+      "date": "2026-12-14",
+      "monthAgo": 7.0
+    },
+    {
+      "name": "SOFR",
+      "value": 4.18,
+      "date": "2026-12-16",
+      "monthAgo": 3.9
+    },
+    {
+      "name": "5-year Treasury",
+      "value": 4.66,
+      "date": "2026-12-15",
+      "monthAgo": 4.9
+    },
+    {
+      "name": "10-year Treasury",
+      "value": 4.84,
+      "date": "2026-12-15",
+      "monthAgo": 5.1
+    },
+    {
+      "name": "30-year mortgage avg",
+      "value": 7.15,
+      "date": "2026-12-17",
+      "monthAgo": 7.28
+    }
+  ],
+  "news": [
+    {
+      "title": "Best Real Estate Deals: Top Tampa Bay retail deals of 2026 - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjNPdGIxOTFXMHZFYU9JUURMb0dOd3B0R1liN0JPY2pVZDcyaE0tRDBuellMMlVYMmExbGlWN25XYVRZeUtZbWNmc3RQb2FXeG5FZDEtNEJSdlFFYnB3ZjhSRExSQVg2MWhwZXFYTmZJelNadjU4UG9VTGZzSXA4dWlwY3FTc1ZWMkpiS0lrYmJNd3Zyb3JTS2lrZG9YS1ZMRUFnMmR3NUZ6UQ?oc=5",
+      "date": "Fri, 11 Dec 2026 11:15:00 GMT",
+      "source": "The Business Journals",
+      "topic": "Tampa commercial real estate"
+    },
+    {
+      "title": "Tampa firm seeks to raise $10M to invest in auto real estate - Business Observer",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVnpKdHgtNWtBZHNJVnpqUlB0RFpNb3YwajRSVnBTdmg0UXlnT25XVEdKZUxlSDUzVWw3R3FmMTBqUG5zQWc1NmJSOXA1S2Fja0w2bmhrVWpKb2NJVHduTEZHb0tzdWsyZEhZc3RDVGtBOHdHcHVMZXZtcGc0c05MVFJyUzRscG1VMC1aM0lNcTc?oc=5",
+      "date": "Fri, 11 Dec 2026 09:00:00 GMT",
+      "source": "Business Observer",
+      "topic": "Tampa commercial real estate"
+    },
+    {
+      "title": "Limited New Supply and Improvements in Employment Help Office Vacancy Edge Lower in 2026 - CommercialCafe",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIcUxROFVvcEp6UXY5X05yNERsdDNuQTJlWVRfenZBc2lwNXhobllSenZTLWxRVjFUM0pPQk1CSWFuaUV0d0k3Sk9PTkVHR2x3REZzaVZDLXVVMGVxWFhiQmZaWXhOM1ZCVl9j?oc=5",
+      "date": "Thu, 17 Dec 2026 14:11:43 GMT",
+      "source": "CommercialCafe",
+      "topic": "Tampa commercial real estate"
+    },
+    {
+      "title": "Westshore Is Winning Tampa\u2019s Office Wars - TBBW",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fS1VqNjJsQ01hSFc3YnNlWHJ3WUF6RW1MbWgtcDNlaGtreXZTT3ZjOE1sVkNFd0Q0QWJnSUV5S0wwb2ZPbWFCVlR6YjctQ2NVS2dvTjFSRFhxYXZjY0ZqdWhCWmJjUQ?oc=5",
+      "date": "Fri, 04 Dec 2026 17:48:15 GMT",
+      "source": "TBBW",
+      "topic": "Tampa commercial real estate"
+    },
+    {
+      "title": "Best Real Estate Deals: Top land deal of 2026 - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdRQUI0LUdhTVg4bERqWTMxbks2M3FGbFJHZUFjbjVFVkpyemlveUw5TzhNOUF5TmtBb19WVlltZ3FTSGluQmttb2dYbEdpRWpaMFpuaUJVc2VQc1VzdUJzRGFhVU1EdkpPc0ZQQ2VETkI2QU1KLVFuaXJnUU5DZkpraUNVM1lHM0IwZ01NMnZLd2o0SzJyQWVacktmZlBE?oc=5",
+      "date": "Fri, 11 Dec 2026 11:15:00 GMT",
+      "source": "The Business Journals",
+      "topic": "Tampa commercial real estate"
+    },
+    {
+      "title": "Tampa Backs 1.85 Million-Square-Foot Stetson Redevelopment - TBBW",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0VGZrY0pLMWhwMDAwTVdyeDAtQ3R0MU5keFJ4ME0zc1ZmWE9kTXAxbHpDejN4WTZsX0FseWlPTThIMDhtOE1uVmxvaW4xZm0zOUQwZ09mV1dlT1M5aXQ5VEVmSTRkZlNGaTdj?oc=5",
+      "date": "Fri, 11 Dec 2026 13:30:00 GMT",
+      "source": "TBBW",
+      "topic": "Tampa commercial real estate"
+    },
+    {
+      "title": "Commercial real estate brokerage firms reported $5.79 billion in sales and leases - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0t5RzZXM1FjRkotcU5uNm9ZM3E4enFHSGNMM21WT3FlSWhKaWFtQ29NZ25nLVgwZGJ1czNBc3hGTUF6aEE5ZkdXdzZhcm5QMnE4eEFqNmdpcFBXNW0yeVd5bk14Wmc4S1ZFS3lZV0dIN3d1TEZxNjZRbWdkc05VYU1xN05uUWVSRkstMUc3cHdEMDdRM2Z5bnlXblJZSkF0c1R5SzJhYw?oc=5",
+      "date": "Mon, 14 Dec 2026 11:19:00 GMT",
+      "source": "The Business Journals",
+      "topic": "Florida commercial real estate"
+    },
+    {
+      "title": "Top commercial sales of the week - Jacksonville Daily Record",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUkRjMm5MOC1FZlJDWkZIWHBXdEdUNEN6Y1RybTRURWZic0dOV2hJenhfUlNDb1BYbTlQY3g0SlF6THRUQXhFT2g0T1VQaDVjS081ZjdLNnZYLU9pTXdSdnRqaEpFS0ZwUXR5UWJveVV2OWNQei1VdDh3aDhtWnk3dkI4NzRIMFBS?oc=5",
+      "date": "Thu, 17 Dec 2026 08:35:00 GMT",
+      "source": "Jacksonville Daily Record",
+      "topic": "Florida commercial real estate"
+    },
+    {
+      "title": "Jorge Guerra shares tips for building business in 2027 - | Florida Realtors",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjEtWGxscnN4cUp5b0lPYXplM0J4M2hfM2Q2X0IzZUo4TEJLbVkzbEFXeGxPS3JtWkRSMWtQRkMtQTh6NU5tNkpjaUhoeGtnS1RJaEM5bnNhZC00X0xnREo5TWhEMDRST3hIWnp4Z2JCZmM5dFNQWFJ2eFFvX0JKTXFKWWJidHZiWWVYaExSdWhWYzhucDRZZWlZdXhjcHhGTU5ybjRubTduZzA5V2hNT0V3?oc=5",
+      "date": "Tue, 15 Dec 2026 12:00:00 GMT",
+      "source": "| Florida Realtors",
+      "topic": "Florida commercial real estate"
+    },
+    {
+      "title": "JLL arranges the sale of high-quality, 249,700-square-foot industrial facility in South Florida - JLL",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWDVHSk9hQjZjbW9rWkZsN0lIcGVOejJaTlNrT0ZoaE9TM2N1ZE5hekpmNzlfckN1aGg3VmpLckZoRnFlMjluaWhJanV4X0JLUTUzUFdsbXE5U2pUd0Y5VndpZVdZc0h1eWNUQ0lSNFZ1TThiU3UyUkp2X2N0NnRTenBhTWFYZTdOUFVyclJqMjJyaDlPbzZ3bzRjejdmTTZw?oc=5",
+      "date": "Wed, 16 Dec 2026 23:41:13 GMT",
+      "source": "JLL",
+      "topic": "Florida commercial real estate"
+    },
+    {
+      "title": "Carlos J. Alfonso Receives 2026 Governor\u2019s Business Leader Award by The Florida Council of 100 - The Florida Council of 100",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVdVcTExTWV5UUtmbnhpem9nY0p0dXVxUTdpWkhnZUxJMk9zTk9yZ01iRjR0emR2M0dudkdINDkycXM0Vm5QYmY0V1VOMDdHUFhQcU1DLUkyQnZWbWZJcmNYa2o5UTczTWczVm9xQVpFVlVvWjRORXM1Q0YtUDRsaWtGQnB5TWxqUXd4cmN0RVdrVmZMNkhITHo5NENYOEhhbVk1QW1yLU91VHpOellvMzV6NkhVUQ?oc=5",
+      "date": "Thu, 17 Dec 2026 14:01:10 GMT",
+      "source": "The Florida Council of 100",
+      "topic": "Florida commercial real estate"
+    },
+    {
+      "title": "What 2026 Census Data Signals For US Commercial Real Estate - Altus Group",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVpGMWJVRk9JSDEwMC1tWWxKSHliVW5URUxGbFZXQVM3Smg2QkVFT19pRDJLdURBd29LMWFHOFp4dURkaVdpOGtVUG43dE1mcmdHdkFyVE9CTnktaW5NUm9veEZINGNqeVBOZkEzWHRCZDl4UEVUcGZUdC1zalNTMndR?oc=5",
+      "date": "Thu, 10 Dec 2026 18:04:37 GMT",
+      "source": "Altus Group",
+      "topic": "Florida commercial real estate"
+    },
+    {
+      "title": "Real Estate: Market Pulse (December 2026) - Seyfarth Shaw",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHdxSVNKa2hsZTRKNHpKTDJUREkyZVMxMEg5UUxvZDdCbXNubldpME9XQ3VzUjZ6Zkk5MW9rUmQwbVdLamxuWXc0VzJodENFcXpFRUNpWTJOb2gzMmZ0bGR0WVpKY29tMUhiS2pVenlCNmRieE1KMnpfZDN2T3ktX2kxTUxWc3BkaXc?oc=5",
+      "date": "Wed, 16 Dec 2026 19:59:22 GMT",
+      "source": "Seyfarth Shaw",
+      "topic": "commercial real estate market"
+    },
+    {
+      "title": "This sector now leads Baton Rouge\u2019s commercial real estate market - Baton Rouge Business Report",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzd0dnpDWnRmZktMQWxPU19IZnU0SWgycW5TanpJOXBkWmRxUXV2VVhxd3dSRHhWaVNSb1U4R3NBVU9rLW9WZHYxSi01b2xlNlhJTGwtZkJZRWxjRzBJbGR1QnlJZmFISkduaUJOVExvZGxPVE1VWUExelpnTkZRc3FsU1pKcU96bGplYnE5aHpHcHVjUTJrbE9vMEo?oc=5",
+      "date": "Mon, 14 Dec 2026 21:11:04 GMT",
+      "source": "Baton Rouge Business Report",
+      "topic": "commercial real estate market"
+    },
+    {
+      "title": "Real estate market will face headwinds in 2027 - Spokane Journal of Business",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEdOT1BieGE1VHZFd3dPLWlGdDB2Z3ZMNmhGOWIycTBQMW8yeHNad0x4eVNTbFJ6b2dLdnFISzdaeUlnTkxHcllvSFBpZTU5TTRhYWViMDM4MEtxbmdKUWFHWWY0R3lYWFFsOFdSS200LWF6bFlCVWtwUXdGLW14VmRzeVJQYkU0TzBzNFJnckdTbkpR?oc=5",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "source": "Spokane Journal of Business",
+      "topic": "commercial real estate market"
+    },
+    {
+      "title": "Omaha commercial real estate market continues to show resilience - REJournals",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0lBUmdZd0UxVkc3clJjYXA5bkJidjVoUHA5d1ZtdGxBUy05YmUzdDIyX3dqNVE5TVVZajZzN21CSDlXejZlOVB0ZDMzWVY2WktQZERaMzltWHpFZWY1UzlqS1lBWUhNaG5RU3pWcGkwNlExWDhCcWFpOWd5MzdSdXEyMGtfYnMxWGR0ZG92dHEwdw?oc=5",
+      "date": "Thu, 17 Dec 2026 11:13:05 GMT",
+      "source": "REJournals",
+      "topic": "commercial real estate market"
+    },
+    {
+      "title": "News | Bank of Canada's rate hike threatens to cool commercial property market - CoStar",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlZyZXlQSmdUQmZkTEdoWUFWYTJXcjU0QVpDZHhiQmRTeEdha2R3c2JFMWlTOEthajJpVElDVkJFV1pTQm8tdUNpVFVsOHBRZVhuQ0c5cHpkRVVCUGUxY3VWRGpLVDZJQjdYRFVMM3FqY3FWOGtCbmNWZElDMWlQTUtGbTRoUjloMVJwVnJzenlHeXVOTXNOUmpvUkFLRGJrUHFJOWRZU3FJc3VtWV9iYg?oc=5",
+      "date": "Wed, 09 Dec 2026 20:35:11 GMT",
+      "source": "CoStar",
+      "topic": "commercial real estate market"
+    },
+    {
+      "title": "2026 in Commercial Real Estate: A Year of Surprises and, OK, Yes, Data Centers - Commercial Observer",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEtjZlh0UmlEdXRIQjlEcEhQb25UaU5GOGNlV05VczdHMm8yeTJHWjVxdmh6cUxvZFktaG54Mk5nM3lnYm40dnVmWGpnUnNXOVplUHhzY21QdHJQaHFmV3o4SzJfUkxERDNUcXZMcXZ3aVpTeDVyR1BTdUxteTFpdA?oc=5",
+      "date": "Mon, 14 Dec 2026 11:30:01 GMT",
+      "source": "Commercial Observer",
+      "topic": "commercial real estate market"
+    }
+  ]
+}
