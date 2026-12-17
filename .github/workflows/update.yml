@@ -1,0 +1,30 @@
+# .github/workflows/update.yml - tells GitHub to run fetch.py every morning
+name: Update data
+
+on:
+  schedule:
+    - cron: "0 11 * * *"     # every day at 11:00 UTC (6 or 7 AM Eastern)
+  workflow_dispatch:          # adds a "Run workflow" button so you can run it any time
+
+permissions:
+  contents: write             # lets the robot save data.json back to your site
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull data from other websites
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python fetch.py
+      - name: Save data.json to the site
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data.json
+          git commit -m "Daily data update" || echo "No changes"
+          git push
