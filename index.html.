@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CRE market desk</title>
+<style>
+  body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#dff1f7;color:#06222e}
+  main{max-width:1000px;margin:0 auto;padding:24px 16px}
+  h1{margin:0 0 4px} h2{margin-top:36px}
+  .rate{display:flex;justify-content:space-between;background:#fff;border-radius:10px;padding:12px 16px;margin:8px 0}
+  .rate b{font-size:20px} .up{color:#0a7a46} .down{color:#d6126a}
+  .story{background:#fff;border-radius:10px;padding:14px 16px;margin:10px 0}
+  .story a{font-weight:600;color:#06222e} .meta{font-size:14px;color:#3f5d69}
+</style>
+</head>
+<body>
+<main>
+  <h1>CRE market desk</h1>
+  <p class="meta" id="updated">Loading…</p>
+
+  <h2>Interest rates</h2>
+  <div id="rates"></div>
+
+  <h2>Latest news</h2>
+  <div id="news"></div>
+</main>
+
+<script>
+// This reads data.json, the file fetch.py saves every morning, and puts it on the page.
+fetch("data.json")
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById("updated").textContent =
+      "Updated " + new Date(data.updated).toLocaleString();
+
+    const rates = document.getElementById("rates");
+    data.rates.forEach(r => {
+      const change = r.monthAgo == null ? "" : r.value - r.monthAgo;
+      const row = document.createElement("div");
+      row.className = "rate";
+      row.innerHTML = "<span></span><span><b></b> <small></small></span>";
+      row.querySelector("span").textContent = r.name;
+      row.querySelector("b").textContent = r.value.toFixed(2) + "%";
+      const small = row.querySelector("small");
+      if (change !== "") {
+        small.textContent = (change >= 0 ? "▲ " : "▼ ") + Math.abs(change).toFixed(2) + " vs. a month ago";
+        small.className = change >= 0 ? "up" : "down";
+      }
+      rates.appendChild(row);
+    });
+
+    const news = document.getElementById("news");
+    data.news.forEach(s => {
+      const card = document.createElement("div");
+      card.className = "story";
+      const link = document.createElement("a");
+      link.href = s.url; link.target = "_blank"; link.textContent = s.title;
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      meta.textContent = s.source + " · " + new Date(s.date).toLocaleDateString();
+      card.append(link, meta);
+      news.appendChild(card);
+    });
+  })
+  .catch(() => {
+    document.getElementById("updated").textContent =
+      "No data yet. Run the workflow once on GitHub (Actions tab → Update data → Run workflow).";
+  });
+</script>
+</body>
+</html>
