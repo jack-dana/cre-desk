@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T11:29:20.613470+00:00",
+  "updated": "2026-12-18T18:09:38.452464+00:00",
   "rates": [
     {
       "name": "Fed funds target (upper)",
       "value": 4.25,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "monthAgo": 4.0
     },
     {
@@ -15,9 +15,9 @@
     },
     {
       "name": "SOFR",
-      "value": 4.18,
-      "date": "2026-12-16",
-      "monthAgo": 3.9
+      "value": 4.17,
+      "date": "2026-12-17",
+      "monthAgo": 3.91
     },
     {
       "name": "5-year Treasury",
@@ -40,123 +40,179 @@
   ],
   "news": [
     {
-      "title": "Best Real Estate Deals: Top Tampa Bay retail deals of 2026 - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjNPdGIxOTFXMHZFYU9JUURMb0dOd3B0R1liN0JPY2pVZDcyaE0tRDBuellMMlVYMmExbGlWN25XYVRZeUtZbWNmc3RQb2FXeG5FZDEtNEJSdlFFYnB3ZjhSRExSQVg2MWhwZXFYTmZJelNadjU4UG9VTGZzSXA4dWlwY3FTc1ZWMkpiS0lrYmJNd3Zyb3JTS2lrZG9YS1ZMRUFnMmR3NUZ6UQ?oc=5",
-      "date": "Fri, 11 Dec 2026 11:15:00 GMT",
-      "source": "The Business Journals",
-      "topic": "Tampa commercial real estate"
+      "title": "Enverra Wraps Up Revamp on 260K-SF Tampa Offices",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTFfZi1XdTdiUk1ZNFdqZHdBMW52aXZLU25jR0wydXVKU0hscWpTZ3lnQkNnZ2UyaVduYi1PSFZXeGVUOERVN0hEeFFyMDlsN0FjMjNacDJZdVcxa1FNd3UxQ25ZSktFMm51UDBWSXZWcmZvQXhHMmNqQVZySVNCa2ZVOEVHZlVtdGlCeQ?oc=5",
+      "source": "Connect CRE",
+      "place": "Tampa",
+      "date": "2026-12-18T15:19:54+00:00"
     },
     {
-      "title": "Tampa firm seeks to raise $10M to invest in auto real estate - Business Observer",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVnpKdHgtNWtBZHNJVnpqUlB0RFpNb3YwajRSVnBTdmg0UXlnT25XVEdKZUxlSDUzVWw3R3FmMTBqUG5zQWc1NmJSOXA1S2Fja0w2bmhrVWpKb2NJVHduTEZHb0tzdWsyZEhZc3RDVGtBOHdHcHVMZXZtcGc0c05MVFJyUzRscG1VMC1aM0lNcTc?oc=5",
-      "date": "Fri, 11 Dec 2026 09:00:00 GMT",
-      "source": "Business Observer",
-      "topic": "Tampa commercial real estate"
+      "title": "Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDY2Rzh5NUljVGRXYndpcjBaejJuZXQ5MEthYTE5ZmtaMExyMGU2VG16SnIxSHVCVWwwbDVSVGxYbllQOFM4elByUV9IRkZEdmdKVmVZUXpZUlpkVFh6QUVqMmsySHpHeDIyOWtMN1V4WW1wekhZMGdYa29PdF9TQlp2cXVNMUtiT1g4MXUxN0VmTy1tN0s1QUV3MXhlWnNNc3Y3TGZoek1rRWotbjlJaW9Ccm4?oc=5",
+      "source": "REBusiness",
+      "place": "Tampa",
+      "date": "2026-12-18T14:33:24+00:00"
     },
     {
-      "title": "Limited New Supply and Improvements in Employment Help Office Vacancy Edge Lower in 2026 - CommercialCafe",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIcUxROFVvcEp6UXY5X05yNERsdDNuQTJlWVRfenZBc2lwNXhobllSenZTLWxRVjFUM0pPQk1CSWFuaUV0d0k3Sk9PTkVHR2x3REZzaVZDLXVVMGVxWFhiQmZaWXhOM1ZCVl9j?oc=5",
-      "date": "Fri, 18 Dec 2026 00:07:53 GMT",
-      "source": "CommercialCafe",
-      "topic": "Tampa commercial real estate"
+      "title": "Core Spaces Plans 2,000 Student Beds in Florida",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3RycmY3WG54UDFOR1RmVTkwV0FPTDZ2dVJDRTdyNkhGZWtzOUI3alVydDhoZkdPRjZKT1RmVmhKRVpCdm5EbVNuSVRZTjdRcWcyT2RjRkxTckZra29pU21SdV9GRFhhWkVDWm5BeXFjNmNZaVAwZE5FWWJneFJ1TVlJdnFfRjA?oc=5",
+      "source": "Multi-Housing News",
+      "place": "Florida",
+      "date": "2026-12-18T13:54:59+00:00"
     },
     {
-      "title": "Westshore Is Winning Tampa\u2019s Office Wars - TBBW",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fS1VqNjJsQ01hSFc3YnNlWHJ3WUF6RW1MbWgtcDNlaGtreXZTT3ZjOE1sVkNFd0Q0QWJnSUV5S0wwb2ZPbWFCVlR6YjctQ2NVS2dvTjFSRFhxYXZjY0ZqdWhCWmJjUQ?oc=5",
-      "date": "Fri, 04 Dec 2026 17:48:15 GMT",
-      "source": "TBBW",
-      "topic": "Tampa commercial real estate"
+      "title": "Florida Polytechnic University receives FAA registration for nation's first flying police vehicle",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2NZVXNOcy1vTUFqRVFoN3VueWljbW56WU1pTkF6YmxGTHREeERWQjN0dTFvZGlnMkNRNEd5aC0tbzBXVzFMSUM5VzlJRnp4WHFzNS1WbU0td1RELWxxYXhCQnhGajVYaWdaU01Ua2lyOU5PcWNnRzBNRzBWTGphVnZZcm1DMTkxWS03cmRyNWlSRXEyeUhnMF9sWnRGeWNJOXh3eHpCY0RJLUJVWjVkc0pVQWxJRDFtQzc1YmdNMETSAcYBQVVfeXFMTUo1eTlpOFpQd0V5ODNBNUJfN3hqVGNaUGd2blFWUHl5TWtlMFlacjljdnpDcjh1dFM1LXV3U3ZrcVJhSkgzQ3UwNlg4bkprYVVqaER5MC1odXJUblBKT24wMHYzQkhqb0IyZXlsdkVUTm56YXZBc2dicHNRc051ZjdvbGZOWWV3UkF2Y21sOGhrQlVyOVlNN1g4THFZT01Od2hIVXNuVFZONFJLcjloNXRzT1ZBMTJWZ0tsRTFMSVlHN0tsSUdB?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Florida",
+      "date": "2026-12-18T11:48:05+00:00"
     },
     {
-      "title": "Best Real Estate Deals: Top land deal of 2026 - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdRQUI0LUdhTVg4bERqWTMxbks2M3FGbFJHZUFjbjVFVkpyemlveUw5TzhNOUF5TmtBb19WVlltZ3FTSGluQmttb2dYbEdpRWpaMFpuaUJVc2VQc1VzdUJzRGFhVU1EdkpPc0ZQQ2VETkI2QU1KLVFuaXJnUU5DZkpraUNVM1lHM0IwZ01NMnZLd2o0SzJyQWVacktmZlBE?oc=5",
-      "date": "Fri, 11 Dec 2026 11:15:00 GMT",
-      "source": "The Business Journals",
-      "topic": "Tampa commercial real estate"
+      "title": "Judge rejects effort to block Miami Seaquarium redevelopment lease",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSkw1X3lLaEYwUnBpNHV4ZG43UVZSNXkzXzFEMHJmWl8yOENVYThOcjIyUjY5UmhaSGdQQnVMSXJGbTVrX0pPTTBrSG5qd0lPTVo3bWRhNWVDVVNucDJFVjVzX0ttY1pGYy1ENzNuSDFJekZ6SXBrZ3FWd050VHQzc1lSMjFobFBKYkJkZmRWbmp1REtQaC01YUZtaFlYQnRFQ1l1NV93cFgwOUoxQ3A5ZC1zWQ?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-18T04:01:11+00:00"
     },
     {
-      "title": "Best Real Estate Deals: Top Tampa Bay office deals of 2026 - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXktVklMLWxzM0cyc2RYcEl6S29uTFFNRGpnVnVUSkViRkFFcHZGUUJVMkYxMkxtSldpblFzbm5CckZOeVRoN3BOZkxFRkg3Z2h2TFBROGxmMFJoeERsRjJBenREWGcySE1hYTg3aTJLWTBtbmM4UnFkOFg2WnZORUlWOWhtNUk?oc=5",
-      "date": "Fri, 11 Dec 2026 11:15:00 GMT",
-      "source": "The Business Journals",
-      "topic": "Tampa commercial real estate"
+      "title": "Pasco County Schools will bill parents for false threats starting in January 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnFpbU1QcW1VSWFYMzhDbFlxa0xnOG4wVDM2Q1N5endaWkhUOUI2TjYtT3R4by0wbWZ1dlV6VWlQX3RsTDF4bzQ2MTcxVE8wb1lnZW5RT2xXLUZyeEtKb0lUcUNVWHhEWGRjVHloZG9ma3JqaGJPR2dxbzdJV1hDVnlyVjVBZW5WNlNjLWdWVFJfMzk2ajJkWGtjS3ZmWGtJYjIwaVU3eljSAa4BQVVfeXFMTWREVWVyRXNIaUJiT1NlNW1LNkxaNDgtWkZIbE9TcHVVSnl4ZVNBcHdVcF9nOVVkN1piYnZlcThWWF9ubm9HMjNfbmtIYzkxa1Rwb2hiTzI1Q0VmTlo5aUV5R0hwVzFKOVlfNVd5WDY2b3hocmZSelNUMnc0SFNOaUNYcXktdUNRdzlxbVZpeXZGOWtyOXktRURXZGl6TU1xU2IzWFhLb1FLaHNwVFRR?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Pasco",
+      "date": "2026-12-18T03:49:52+00:00"
     },
     {
-      "title": "Fast Asset-Backed Florida Real Estate Loans - Bisnow",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVFc5X3FPS1BKRVFnTElWUjBRQWNYQ01jNFlNYnNZMHFjbXBnem8xRTBxTmhvQVB6RTZrZURQNlY0R2xXcWdwVWwydHhvN2FxUm5CRmlHempUNE0yclcxNXVrejlyMG5pczJOYTd2eExHY1hvNmRyZXZVN3pTdTlieWtjUDBKZnhMM1lJaU9WeGF6Q2gtQlBDbFcwQ0F1SFAzWDZNM0dqQzlUeDI3ejBqb01lbzRaZXRjdGJDYVJ3TGdmQjRlLXA5aHl3bFJ6MzQtYzVyUWloRnN2Y2g4Y0E?oc=5",
-      "date": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "Bisnow",
-      "topic": "Florida commercial real estate"
+      "title": "Hillsborough County jury recommends death in Daniel Negrete double-murder conspiracy",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR2M3UzZwd0lsd002aUotQjBtMi1OaEQwOXdZMGhDT092ZXpVclRNMWp5YmFjTlcxcVAxakF5YXV6R1JLRTdNS3VRM21telM5RGtjaGFUTVRmTFI5RTdKaUtWRjE5dXY2dG9PdTV5TlV0T2tUUVRTZmZNSmc3VE9maVlBM0JKMk55cU82VG5KWU00NE9hcGxXd3VVNGViZ9IBowFBVV95cUxNNV9Xb2hBY2FPSjhsNnJvTF85OXN5YlNlSENqTWNkWDZrbEN5Zl9yU1hZS2RvempZSW1kQXZoSXVWRGpRbHhVTXhwWTBLU1dwaDc5ZlVWVVpfQ2NSamUwbzFYajh6c29jRGNRZVFIT0JwbmVxT3ZMZDQ4UUZDcnRmejF2NTFNbDFFTnlVbkR4N3ctelVRTV9uWXRHTmZ1NWxiZUt3?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Hillsborough",
+      "date": "2026-12-18T03:42:55+00:00"
     },
     {
-      "title": "Commercial real estate brokerage firms reported $5.79 billion in sales and leases - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0t5RzZXM1FjRkotcU5uNm9ZM3E4enFHSGNMM21WT3FlSWhKaWFtQ29NZ25nLVgwZGJ1czNBc3hGTUF6aEE5ZkdXdzZhcm5QMnE4eEFqNmdpcFBXNW0yeVd5bk14Wmc4S1ZFS3lZV0dIN3d1TEZxNjZRbWdkc05VYU1xN05uUWVSRkstMUc3cHdEMDdRM2Z5bnlXblJZSkF0c1R5SzJhYw?oc=5",
-      "date": "Mon, 14 Dec 2026 11:19:00 GMT",
-      "source": "The Business Journals",
-      "topic": "Florida commercial real estate"
+      "title": "Florida child care advocates call for greater oversight of illegal daycares following infant's death",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTEVZaF90c3BZV1VZOV9WTmdJYk53bnNSd1B3bDRMRVIxYUkzdVZxWDhjeGUwcXltLWduTTNmeDh1OV9Ua282RkNqTjliMUd5LXhVRnU5b1lKT3h2aFRSREYwNHNKUEgyM2NPLUowQ09uS1ZuUzVDQ2duSDdpdi1HbWs3cWJnYjdMcVN0ME9RNFJ4Ui1tM0U0TnlEZ2xDdS1vMU9wbDFUckFkQVN1YnV3X1Q4RE5JeHI3MVNCUnlHU2zSAcYBQVVfeXFMTnBIb1c2YTVBTHVMQ3pHNmQ2bFgyS0lOYjJRc3JydGVOUTZKY3g0VDRHa0MtWUREQmxNWjJ4OWZXZjIxbFVuQU44eU10T3J5VkozUmJ2cE5qNllYVnRKQVd2VDFpOFZPMDRpSkZzZWFld1lqLU5FTkJYbG8tc09TTG1kMWF6M3B4WEluLXBDWFUzNTJhdW5ZeFh4aVphS29SUmVaY1JVQml6Q01janFPcERBZWZ2ZVlXZkcwLW16SlRRdWdlSWRn?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Florida",
+      "date": "2026-12-18T03:16:19+00:00"
     },
     {
-      "title": "Top commercial sales of the week - Jacksonville Daily Record",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUkRjMm5MOC1FZlJDWkZIWHBXdEdUNEN6Y1RybTRURWZic0dOV2hJenhfUlNDb1BYbTlQY3g0SlF6THRUQXhFT2g0T1VQaDVjS081ZjdLNnZYLU9pTXdSdnRqaEpFS0ZwUXR5UWJveVV2OWNQei1VdDh3aDhtWnk3dkI4NzRIMFBS?oc=5",
-      "date": "Thu, 17 Dec 2026 08:35:00 GMT",
-      "source": "Jacksonville Daily Record",
-      "topic": "Florida commercial real estate"
+      "title": "Lee County man accused of threatening mosques, Muslims",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU0s0Nm5PZElmcTNvcDN1a0xnQUxWbGZxd01LMVcyeEZ3TW9tWG1XeWgwcVNDaGdSaENqU29aVURpNk9NRFhPT0Y4aFlzUzBKaEREUTNGQm0tazBtYzBDOXdUWDQtZG9GY013cElFeHUxTWlmUkJnV054MGotbFhUckpMaVZndjRBTmdYZjE0dnhySTFtSllKeDRQeVpXTE9KSi13ek1yOW5iQmFkeFp3eEpGeTJZVTVJbW1NbWJlN3l6Q2VBWVh2b2FoSi13b2pRZ0FFOHJR?oc=5",
+      "source": "WINK News",
+      "place": "Florida",
+      "date": "2026-12-18T02:38:08+00:00"
     },
     {
-      "title": "Florida Trend Real Estate News - Florida Trend",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02WXRPVUFHVnowZlEyVGFKRXBheThMeGpoVHpWazZIVWpweTE1X1ZxS2ozVWpnNWVnZVJocVpOMG4yUTkwLTNKYjBCOUJHV1V1Wmc?oc=5",
-      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "source": "Florida Trend",
-      "topic": "Florida commercial real estate"
+      "title": "Meet Florida\u2019s new generation of snowbirds: Younger families embracing life on the road",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR251eGZfOThQSWxBLXRCa1RpM1FPRUdhc0V6N3RnWmcwdjhwS2o1RDRzVTV4YlgyUDNQaTNhWTdnNVM2ZFBxVXI0amQ0SUlKMXFZQVpfVUc0dkM0azJSZmN3c1lhbk1tWmlKN180RU1RUWtKbzhOZm9pZ21lNmVaSnZrTmNPNnVhbTNtU0lDZE01XzJESmU0ZGl3Q0RQQTZyYnd1TXlyVDhiUdIBrwFBVV95cUxNWHFOU3RUX1BFcTR0NTN5RlR6QjU0djkyTmFtV0gxZXYyNWx2U0MydTNyNzFJbkdndDF4eWptNVJPVFpsM3Q1MXBmX0I1TS1BTHYzRFRyc0xON0h0T1pxRFVTTGl2SUxNRkhWc0ZxS3p0ZzZsMDlkWjl6U2p4Ti1zVW1yZ0dkYUhSX1B0VDBNMUxBQy1lWW9mTU51ejUtS1JHcFRQaHpzTWt6akg3Rksw?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Florida",
+      "date": "2026-12-18T01:23:55+00:00"
     },
     {
-      "title": "Jorge Guerra shares tips for building business in 2027 - | Florida Realtors",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjEtWGxscnN4cUp5b0lPYXplM0J4M2hfM2Q2X0IzZUo4TEJLbVkzbEFXeGxPS3JtWkRSMWtQRkMtQTh6NU5tNkpjaUhoeGtnS1RJaEM5bnNhZC00X0xnREo5TWhEMDRST3hIWnp4Z2JCZmM5dFNQWFJ2eFFvX0JKTXFKWWJidHZiWWVYaExSdWhWYzhucDRZZWlZdXhjcHhGTU5ybjRubTduZzA5V2hNT0V3?oc=5",
-      "date": "Tue, 15 Dec 2026 12:00:00 GMT",
-      "source": "| Florida Realtors",
-      "topic": "Florida commercial real estate"
+      "title": "Operation Christmas Cash Out: 12 arrested, 232 illegal slot machines seized in Florida",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTZ2d2dZY1poWklNbXpIUXM4NmJIcHVWcjNkbjNUZXVLaG5fRFpIbTVhNVRYM25sd2RkLVVCT3V3d0ZfRFVpU21paGlUS3cySjVVVXgtMlEtMEd1U2tkRmFqelBlWXBuWmtzdXZwNnplT3N0ZlhURkExRkVTWTFfVlA2T09rMmNnMzdUd1I1dmZqWlVXTVFHVkpnclpERDRDZlB0NXFuRHVrelhBa0tjMWFB0gG3AUFVX3lxTE9JSjNka2F0TE92MkxhUjRLVUdVc0FlOG1iQkRTM1lpbFdqcHVwaU5MN0lzRUhkbjBQeHBhZm9yTkFERGJCOHFLYTRzQm9BdVM1a2c0ZU9qSmdtaEM2MEpJVEtFX0hiYTF0Z0JSUnpvdTN3VjQ5RXRiRzZiNzhma3AyXzJ0aGJiam5aM2c2dk1XQlptSk1lRi12cWIzQTRQaF83azAwVG1XMmlzM3REdlhhT0lmTWZzTQ?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Florida",
+      "date": "2026-12-18T01:12:36+00:00"
     },
     {
-      "title": "Carlos J. Alfonso Receives 2026 Governor\u2019s Business Leader Award by The Florida Council of 100 - The Florida Council of 100",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVdVcTExTWV5UUtmbnhpem9nY0p0dXVxUTdpWkhnZUxJMk9zTk9yZ01iRjR0emR2M0dudkdINDkycXM0Vm5QYmY0V1VOMDdHUFhQcU1DLUkyQnZWbWZJcmNYa2o5UTczTWczVm9xQVpFVlVvWjRORXM1Q0YtUDRsaWtGQnB5TWxqUXd4cmN0RVdrVmZMNkhITHo5NENYOEhhbVk1QW1yLU91VHpOellvMzV6NkhVUQ?oc=5",
-      "date": "Thu, 17 Dec 2026 14:00:54 GMT",
-      "source": "The Florida Council of 100",
-      "topic": "Florida commercial real estate"
+      "title": "Political Connections Florida December 17 2026",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZlBUbVlZOGx1azdySzhaNHFQSnM0YkZaRGNHTEhvMFA5Y0NBNzhCYW84bjBtNG5fNUQybThHcW52am4xMXlwOE5TUlBLVXRSNEZxc3d1dE11bE52dzE2Wm5yV1ZrZzhwTDZCSW1GSkxlRUZ6NTFHamhuTENQX19aSUtRYktKMzhVZFQxMms3X2hpSDQwdF93UHVqQ3lqY2xxMjFuellHQW5YeFEwa2c?oc=5",
+      "source": "Bay News 9",
+      "place": "Florida",
+      "date": "2026-12-18T00:30:00+00:00"
     },
     {
-      "title": "Real Estate: Market Pulse (December 2026) - Seyfarth Shaw",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHdxSVNKa2hsZTRKNHpKTDJUREkyZVMxMEg5UUxvZDdCbXNubldpME9XQ3VzUjZ6Zkk5MW9rUmQwbVdLamxuWXc0VzJodENFcXpFRUNpWTJOb2gzMmZ0bGR0WVpKY29tMUhiS2pVenlCNmRieE1KMnpfZDN2T3ktX2kxTUxWc3BkaXc?oc=5",
-      "date": "Wed, 16 Dec 2026 19:59:22 GMT",
-      "source": "Seyfarth Shaw",
-      "topic": "commercial real estate market"
+      "title": "Florida hemp lawsuit: Businesses fight to bring back THC drinks",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWd3MzVFSlFjUEdEWkwtejJKZzJBemVYZXl2MGMwWmRDd1p3Ykc4dFE3QXUzTThjUklCNllRVmk2NzljQUdjaGwtWUctSURHTDgyRVpIY1NxRmFzVWpOMWVqU21nMTRYaWRVZlFMVEJUbGtLNlNpem5oRDcweTBMdnpfcGhUdlJkZS15V2p4WWlYalZX0gGaAUFVX3lxTE5iazlUYlE0S1hRUWJjd2lEc0dnWkZ0dVg1QzZPYmVsVDNUNEtVMmlGOHFpejZuMjNuQkUxV3REd3l3NEV6SzNtWkVKbFR5MTJNbzM2azVfalA0XzNjR0tQZ0N3Z1JQVDZTdDFXMW9nTG5rRkVkTXQ0U3hJdDV4R2c4U2tJTVhWOVl4VDBxSlJoMEZucDYwUTBfZVE?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Florida",
+      "date": "2026-12-17T23:49:44+00:00"
     },
     {
-      "title": "What you need to know about commercial real estate market | CZ - Cushman & Wakefield",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDhLMFQ3T0VZcDIwTmtyRFJMSlhQSTI4QnNxaXVLQzU5b0VjSktNVVBjcDVVSm81aEpzY296SVhVcnp2RjN0OFJWMElaRHVtTmtpTG5hU0M5NDcyRXJ6YTZGa3liemUzbEV5dHFLUzlMMWhsWG9qa05wODlDby1NUFI5c2c2bjJHZzRZZ2p0eTl0T3JmWjFUelU3WldXakNxQmt4TVVsMGlFYVYzdmFVcVZDQmdDanFT?oc=5",
-      "date": "Mon, 14 Dec 2026 19:12:20 GMT",
-      "source": "Cushman & Wakefield",
-      "topic": "commercial real estate market"
+      "title": "6 arrested, cash seized in Jacksonville Beach illegal gambling raids, gaming officials announce",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObVJUZ1dmRGlzWWdFREF1enAtTmp4NHU1NFVUQ3psdGxsVjNQMmc1em1ydUpLVFk5a2MyQy02Z0NmRkkya0dzNDI0Z2luXzJHMGQwVF9Ka2JZR0dDUnFqbnJoREhBNGdjRHM3TTFDQldQeGpZMktiLXV6bDBPcFUzTnAxQlRRYXRlTVV3VWJsR2FWVVRJX1BFa1JyYlFCSnJlQ3VILXVBeHlFeDdwNzl1aS1mYWV3Y1VEVExGTEY5QlowcVNtUkU1WUtWRTBaN2h0N2lGWmdEc0U?oc=5",
+      "source": "News4JAX",
+      "place": "Jacksonville",
+      "date": "2026-12-17T23:02:25+00:00"
     },
     {
-      "title": "This sector now leads Baton Rouge\u2019s commercial real estate market - Baton Rouge Business Report",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzd0dnpDWnRmZktMQWxPU19IZnU0SWgycW5TanpJOXBkWmRxUXV2VVhxd3dSRHhWaVNSb1U4R3NBVU9rLW9WZHYxSi01b2xlNlhJTGwtZkJZRWxjRzBJbGR1QnlJZmFISkduaUJOVExvZGxPVE1VWUExelpnTkZRc3FsU1pKcU96bGplYnE5aHpHcHVjUTJrbE9vMEo?oc=5",
-      "date": "Mon, 14 Dec 2026 21:11:04 GMT",
-      "source": "Baton Rouge Business Report",
-      "topic": "commercial real estate market"
+      "title": "Flooding in Fort Lauderdale leaves cars stalled, businesses impacted",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGNyOFZ6QlpIejRXblhWMTM4dnpsSnl6ZjJvWk1ZV2lIWmpWa0hUdUpZYmZOWmpET0lUYjBmQ28xMHA4cjB3ZjZIdWtULXQtcGNfNnJZdmljSVpnaEpraFFRVk1PdjZOS2JzV25OVndrUUxsWG41SmdCdm5lLUNESUtmVXVWUmxkdk4yaWZtWkR5aE5oaW1NMENGWG5CNC1vZGVWcUhhSG5ibUE3MWNMOQ?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Fort Lauderdale",
+      "date": "2026-12-17T22:51:16+00:00"
     },
     {
-      "title": "Real estate market will face headwinds in 2027 - Spokane Journal of Business",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEdOT1BieGE1VHZFd3dPLWlGdDB2Z3ZMNmhGOWIycTBQMW8yeHNad0x4eVNTbFJ6b2dLdnFISzdaeUlnTkxHcllvSFBpZTU5TTRhYWViMDM4MEtxbmdKUWFHWWY0R3lYWFFsOFdSS200LWF6bFlCVWtwUXdGLW14VmRzeVJQYkU0TzBzNFJnckdTbkpR?oc=5",
-      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "source": "Spokane Journal of Business",
-      "topic": "commercial real estate market"
+      "title": "Florida People & Companies, December 18, 2026",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTW5hT1hjRS1QaV8tM21fejBVRWVJejZVUFIzVlpjcEU4anBqZEFpY2VGZUNkbzhkSnZSVWFjRUtSTUtDQzFCNEh3VjlDQ1lMX0NUdVhoWnVZQ0VjNnoyOGZvSllydVNCR0hWMFkwZHdPRWJzelRVaUNNYWxIMUNsTXJ5Yw?oc=5",
+      "source": "Connect CRE",
+      "place": "Florida",
+      "date": "2026-12-17T22:44:16+00:00"
     },
     {
-      "title": "Real Estate in a 5% World - Apollo Global Management",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWFsWEFQdUFGNkVWTHotemloOVVUWm1BeEJOVlB2MmRfSlBqNFpuNEd3UFFZc1hSSzhFZzZwa1I2dDVoa0hSVk5sc2Vxa051OW9ZSWZTZnRqVmdUZUduaklNdzJCc3JGSTFtT04tYS1RXzdNb3gxc0xBNlVLb3cwX1Y0TGNLblF6cVF1SDBYSTJ0M2VYWGFyN3NJRURRQS0yZk94UERB?oc=5",
-      "date": "Wed, 16 Dec 2026 07:02:12 GMT",
-      "source": "Apollo Global Management",
-      "topic": "commercial real estate market"
+      "title": "\u2018He can\u2019t leave here\u2019: Barber\u2019s CPR saves firefighter\u2019s life mid-haircut at North Jacksonville barbershop",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNHVZMDBQSVNQNkUxWlppYzA5b2JYclZvd24zQXVaYndSNFlZMHFLZm5lR2NCZlJLajc0bzFJVXIyOG0zQmVpbTZmVXRmdWJnWjVBcjFxQnZXd2FyU2lDdzVVbEN3eXN2Nl9JQzBONDFxa3EyNjh5T1oxT1ZPSmtKcGFVay01azgwdTUxbVlNZ3NHa2wyd0JpME5RUnlvb0Y3M1M5UUNpQTlEVmVGaS1ZV2hJT1lKWDI5RGttZU8xV3lBTnhYVUhjUmZETnhSaU5KUTkwVg?oc=5",
+      "source": "News4JAX",
+      "place": "Jacksonville",
+      "date": "2026-12-17T22:40:47+00:00"
+    },
+    {
+      "title": "A driverless Tesla Cybercab ends up on Miami Beachwalk, stopped by witness",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeVpQSWtMQ0lYQXR4UGtUcWxtenNhUGVMeWV1SzNlUXR6NHp3MTd6UXhMUm55OVZhaFFqQ0RXZHozUjJMR2dzOGdCZFdEa1Y0Wjh6bVJYX1lxZkxrV3VWcjNiaXVHNGxuWDVmMXMwQ19sZ1QzNXk1RE1HYndDTnRDN3k3R1ZxbTJrbzFaNndiTDJHYVI0UUlXeU4xVDgtN0VZaWFFQTlVYTdmSm5WOE9LNmxwVTJ0cGlHdlMwRA?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-17T22:39:04+00:00"
+    },
+    {
+      "title": "G20 deal has some in Miami-Dade looking to the stars: \u2018We\u2019re ready for the future of space\u2019",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWnFtSnZXQmVpVWx4ZjJDcjk5dEF3YlJxNDd5SzFYbUhacllVM0wyZ2F5d3NIQktSazBLTjlkNTlwcUlaVUtJcUQ3NUtBenNqc1B1WlpKNEJBX0RGQmt4WjJfdHBqOVp5bEh0blpXTl9aUWdqQ1lQd0RwLVRkOFhDNG50X0hhQ3dNWmdVby1uWndjaklKVjB5azVmYjhKcTVEUHJHNlpyMFRkWUo3RExobHdrSGI1ZXFwMTdTUVVoMHBlbHhVNmY2US1ibFM0Qmc?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-17T22:10:28+00:00"
+    },
+    {
+      "title": "Florida Gov.-elect Byron Donalds outlines economic priorities ahead of taking office",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXNUNE5MZUFaRG9ycm44SlcxNVNtLTdtVVV1V3Nxb3JpMEJtQ3pfYVJKTGMydnlISEpJRFpnU3NJMGhOQXVxc1dOTGhhcDVicU8xcmxwMDdVN0FSUkdfZ24zV1NfWmdraFJxZ1hZWlFuSDRLQ0Nua1J5UEdvUi1xSW4yaG12YnF6MTB6MXRMTVlPbmNFS1ZQdGpCUUdQNEt5d2xDZ2trWUJNMmVsQW0yYnZsMmxUQlJwT1RoRmpsRXFYYklMZ1lZRS03SHRoUQ?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Florida",
+      "date": "2026-12-17T21:44:28+00:00"
+    },
+    {
+      "title": "Miami woman accused of throwing rock into apartment, striking woman in foot",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWtXSEJGcWRnUjJPNmJlU2NwQ2Z5NGtDZzVKZi1ZanYzWTA3c0lJSkd1VzFKcHVHMEEwY05QbHlZaWJ1NXpEOHNaeEVZMXlkLXRJRmZ2OEVlekVwYkd4R2NCamxMRDNXUHRrTGp1Mkl2b3U1clBfYUJvVGwzcExjMGJ6b3h5S2ZrZ2VIZHlqNWxRaVZqT0draFZyZlNqaW9BbnVhTnpXa1lBRHhFWnRsTEdIVlZmQjlwaVVUaG5R?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-17T18:06:48+00:00"
+    },
+    {
+      "title": "Jacksonville man, 2 women charged with street racing on Arlington Expressway after officer clocks vehicles at 100mph",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUIwemVWb2pyNmNYaC1SdXNNRkQ4UWNFeWxuVVM4R1p1cXh5bkk5TmxpTHh3Q3BWMndKZW5HWDhRZmhkVU1rS25BMTBxVnRpVTdrS0JPTXVnZ3lfQ093emJmNGxsQVFITkFKckE2M0N5RmpYYjJoM2t3YjhjVDh5WmxMTElzVlNtdWdqdThVSE1MS1lSVS03MjUxdHlRZGF5VWFXSW93WUNvSFhXVDVvcXpJLU9xUmlDN0JPZEdEVExpbG14bC1SOThTTmtiYkVUSEg2R1k4c0FObVlTVk1USFRyZVQ2cG9NX3J3MV9temdqWFF0bGc?oc=5",
+      "source": "News4JAX",
+      "place": "Jacksonville",
+      "date": "2026-12-17T18:04:50+00:00"
+    },
+    {
+      "title": "Miami Heat brings Christmas cheer to local elementary school students with toy giveaway",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTng2LXhfTXJBNXRRWk1QSXZOeGdURE5oenhzRnBpZDVBRnJ1R09JOElHaGFCblFRMEozZTZBbk1YM1N2cXlwYV94N0JpNmVKOXlEeEN2UEEyQ2ZVX044SFl1Y0JuUk5zOC1kY01VR0ZsTm1YeHhHalg1NTE2LUtOdUxwWThZMVIxbXBUc3p1ZUc1WFRFRURyUC1xdUU2U2ZJMlI3VDdmakJwamJYbXB0Rl9jd2VFUzJwNU5OLWl2TWlDSG95M1RmTzVaZkZRdw?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-17T17:50:26+00:00"
+    },
+    {
+      "title": "Newly released bodycam video shows North Miami police shooting; officers\u2019 use of force deemed justified",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUJJUEp2dzlCN19WclBZMFM1UHN3endPV3hKU2U5NFZPR0E4R2tUbk9BM3RyM1RiSmNUbVFNcFRzeG9tMTdtbG03d2NMdzBwWUgzYlBaMWx2MDctdTBoSnUzSTJmN1ZTeW82cXBMTnNkcU9OVmZqMUxXaFFJd3htWDlHYl9LaTd3VF8wSFVxbWJBeUt6RUx4YWN5S2dsZlJkM1I3Y0c0bFdTRElIMzllMW9NNzFvSHVhczRqMXZTZlR5UWZVUWxuZTNsaDB6emJnU2VMTG9tYWJGSVJLUHdvZWZB?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-17T17:49:02+00:00"
+    },
+    {
+      "title": "Miami-Dade man pitched 20% crypto gains, steered chunk of victim\u2019s $294K to gambling site, cops say",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbC1jUm4yTEhsTExPcEM1cWpPcEJJWlRTMVRsTlljQkFXSkxkTVBCRjZ3M2lzRkV4TkJxd1ZkRU9TOFpwQS1FZlQxTmRyUE9DdnpPYnEyTnlEMmVsdFBmVlZibGtpUDYtOWFWSnl0Z3dKcG1KV3ZoWWdld3g5anRaZTZKR054Y2FHeFNIOGlyTHVWcjBTWVB0ZWdiM1I0ZGx0SlFFXzlaSWExSFJHQnFiRTY4VlcwSFNoU3VKRVFaSV9yelQzYXo3RVZGYm4wTXNuVDVnQTNNUzY?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-17T16:54:41+00:00"
     }
   ]
 }
