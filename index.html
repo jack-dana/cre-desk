@@ -12,6 +12,7 @@
   .rate b{font-size:20px} .up{color:#0a7a46} .down{color:#d6126a}
   .story{background:#fff;border-radius:10px;padding:14px 16px;margin:10px 0}
   .story a{font-weight:600;color:#06222e} .meta{font-size:14px;color:#3f5d69}
+  .tag{display:inline-block;font-size:13px;font-weight:600;background:#06222e;color:#dff1f7;border-radius:20px;padding:1px 10px;margin-right:8px}
 </style>
 </head>
 <body>
@@ -22,7 +23,8 @@
   <h2>Interest rates</h2>
   <div id="rates"></div>
 
-  <h2>Latest news</h2>
+  <h2>Florida commercial real estate news</h2>
+  <p class="meta">From free news sites only. No subscriptions needed.</p>
   <div id="news"></div>
 </main>
 
@@ -51,6 +53,7 @@ fetch("data.json")
     });
 
     const news = document.getElementById("news");
+    if (!data.news.length) news.textContent = "No Florida stories from free sites in the past two weeks.";
     data.news.forEach(s => {
       const card = document.createElement("div");
       card.className = "story";
@@ -58,7 +61,10 @@ fetch("data.json")
       link.href = s.url; link.target = "_blank"; link.textContent = s.title;
       const meta = document.createElement("div");
       meta.className = "meta";
-      meta.textContent = s.source + " · " + new Date(s.date).toLocaleDateString();
+      const tag = document.createElement("span");
+      tag.className = "tag";
+      tag.textContent = s.place || "Florida";
+      meta.append(tag, s.source + " · " + new Date(s.date).toLocaleDateString());
       card.append(link, meta);
       news.appendChild(card);
     });
