@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:09:38.452464+00:00",
+  "updated": "2026-12-19T11:23:44.109133+00:00",
   "rates": [
     {
       "name": "Fed funds target (upper)",
@@ -21,15 +21,15 @@
     },
     {
       "name": "5-year Treasury",
-      "value": 4.73,
-      "date": "2026-12-16",
-      "monthAgo": 4.89
+      "value": 4.82,
+      "date": "2026-12-17",
+      "monthAgo": 4.86
     },
     {
       "name": "10-year Treasury",
-      "value": 4.9,
-      "date": "2026-12-16",
-      "monthAgo": 5.07
+      "value": 4.99,
+      "date": "2026-12-17",
+      "monthAgo": 5.04
     },
     {
       "name": "30-year mortgage avg",
@@ -40,11 +40,102 @@
   ],
   "news": [
     {
+      "title": "Pedestrian struck by 2 vehicles in Broward County, 1 driver flees scene, authorities say",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZVE5dzRkb1Z0T2stZ0NrZmRTbnBMeXEteVBRVVlwWjlQRmhaeHFDN1NyV0J4NTE0dXZQYzdnZXJWV3dKaDlSMk5rMlVxX3FyNldQWGFpR3BLb25UNk9Wa1BVdVZSbGZIQTkyZEpPWHBlVXZjcy1KX2tJcF8yR1RlNEdGMV9vU2o0QWZBeVVkYUNRbzRRQmNleFcyaHltWEwxQWpDcDN6SWozMXpmXzR2NzJpc0I0a1o2UF9tQ1BtM2FWN0N2TjZGZlRyQThsZw?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Broward",
+      "date": "2026-12-19T01:32:01+00:00"
+    },
+    {
+      "title": "12 arrested, $159K seized during illegal gambling bust in Florida",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWtJaGNpQ3hnMFUtS2QxMFlBdEdOMjJIVU9SaC02NWhqdFRPVkdnMUwwaHNsZFJjeVk5SVBBSlk4emF4WEZYbjRQZXB3YUdRV3lvaU8zUmZvWDdIT3NIXzUtNDU2WGwyMHNCU1UxMFlLRk1zLWN5SmdIeFJZS1ZTRzFuWFkzUEllUzg1U19WVkdfUVVhTUR0NlE2eWVNc1RwNGlYWml30gGrAUFVX3lxTFBad0FRR3VpSlJMQUVSOWJPMlc1RGVVMHZuYlFOVkRIRWJSUHAxWU44UWtJQVZNbkFYdVZMV2JFZWlPR2xQaFI0OTFfd3dub294MVA1cmdwT0c5VkNvcFlpTENuZVlFRlZFNEZ0WUhfTmktdzZndHQtaHFFOTJ1NGtHaUs0aVozVU1tcU5mMnpMUjRDcUpyMjAtQk5TZkE3bS1WUi12QW9BNlkySQ?oc=5",
+      "source": "WFLA",
+      "place": "Florida",
+      "date": "2026-12-18T23:45:27+00:00"
+    },
+    {
+      "title": "Missing Sanford woman\u2019s body found in retention pond",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUh0OEE5Y1FyaEgyZDZrZElCTGxNY21YMndqa3BOeW5fcC1EbklHUjB4TmtmZmpJbDlVQUhXbEROaGptWW1tSFNzLWhVeHBJNzlHa1Q5MG9lSGxRS25rVlRnTUctX1dzUDl5LUsxakRCSmZ6NXdVdEtzYTZlZnhfY09HaXo5dk16UFNadXJjekxtdkpnUE9tbENOcW5mSUk3R1hCMThXNkxNWHJfLUlF?oc=5",
+      "source": "News 6 Orlando",
+      "place": "Sanford",
+      "date": "2026-12-18T22:00:11+00:00"
+    },
+    {
+      "title": "Miami Coast Guard seeks 2 missing men, makeshift boat after departure from Dominican Republic",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1o0elhZUTdESTZfM0ZNb2ZRdGtuS0syVllOVjROQkVaZWVWTS1tU2FlemNfSmRyWXIwTHA5TzVJZXFTVGZpT0xLeFg0UEs4Y3ZsNDNyUGNBd21nQjhMb2g1N0QwOUdhbUVnRU5NSDl5WGoyNUNvZl84WXVjOC1YRE5qbml0THk5bU5LQTh6cklHTmVjRjBLamx5NmpUX0xWRmNwR3BaUklvRnlBOVpGLXYzSXJyUVEzUUQ0V1dUaU40VzA3NGl5cWZ3UmJEVXVSbnhURmdR?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-18T20:56:36+00:00"
+    },
+    {
+      "title": "South Florida Bank to Buy First National Bank of Pasco for $26.6M",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GeUV6dFhUanQ5aHVSdHVGOGJ0T0dEYXBpQTdFMWNGTk5ueGdGZUtxSkdKMk54bmVJTk42N2o0VDZ4T1QzRkVoa1ZhTFJuTnJzS0V4WGFIWEc0SjQ?oc=5",
+      "source": "Tampa Bay Business & Wealth",
+      "place": "Florida",
+      "date": "2026-12-18T20:38:34+00:00"
+    },
+    {
+      "title": "Multiple Florida businesses sue the state after federal hemp-derived THC ban goes into effect",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQlliUTRMaG1NaVNQSDQ0eHRRazdaRW1xbWl6M2lwVnpGVkkydWFGU0dVeTcyblB1aHllZzg5UHNROG1PcmhhX2VpYmZ3bkt3cklBZ2dzdjJsTG9SV2RadGNiV1VrX1FJanhIdldnUTJNOURqbldGakNCSHd3OVhHR1JUOVhSS3dWVlZSZlhtZ1I0dElEVE9IS2tZandkUndrWmhoZkczMHJFQjhsa1lQMzdwYWY1NXFzYXhiU2E5Zlp3cXpYWE9R0gHMAUFVX3lxTE85ZVlBTzdWcVhYX2hZcFRHb21MSW5YcGpabU9ZWXlNOWNVN0ZJWlp3eV9VQ19sR1haOXAwTHZkQ092QmdiSW85UFF3cFNPRGRVSWdJZ3JPeWlHbDVTVW13TEVxQmJLQWpORURFOW05UjlBQl96U01YeHh0SERud0ZTd1ZLMjdIX0RTMUVSMkNmWHdlUmN1dW9EcVROaDJQTHJwaWxJOWxjNWE4T0tYQWNWQXZYMHdyLVBLczE3Q01uWGNZcmM3UWlpeVVoUQ?oc=5",
+      "source": "WFLA",
+      "place": "Florida",
+      "date": "2026-12-18T19:07:23+00:00"
+    },
+    {
+      "title": "Miami International Airport reports network outage, long lines",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRndhVTZGYkRHSy1CeDM4eFJuSTlHZ1RqQU5PZC1nbHB2LTI0N0hnb2RTVU0yTXhfc2RET3VWY2ZBYU9sa0lMVzZuOHNKd0I4NHhOR0p5RHpWaFdYWmk5VVQ2S0d5NGZkZE5wT29WSzF5ZnZiVjB0bkd3V1JPRTBVMVNDb1VTRW9MbVh5SDk5eXdTSDBjdVdISG9rV29ib3E4?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-18T18:39:43+00:00"
+    },
+    {
+      "title": "Florida dog owner arrested for leaving pet chained in flooded yard: police",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdloyRUNzRGlydVFyTHEzWTgzRWtpWVE0blRnemEyZ0g4OTV6MF80anVJeHZoZEQ4SmtvOW4xX3JfRVFuTjNfSUpDLWVIVHRoRGphV21vMnF4UDlGYWtTZFJIcll3dG8xcGtjSGlLcFNuZGJLd1QxZ3pDV0UweFVLWXAtT1FiMzZjb0tTdVdLeFJsejVUU2hmNjR6TW5WSFZxQ05xeUlDR0xxSEpk0gGyAUFVX3lxTE1OazRsejJQdDdDT3RndU5HcDdxNG5LUUphXzJlbTNTazY2RmRZODlPbUc1WGw3OFE5NXh4QW5Ya1o4eGFDOUJ1NEM1b2RTMkpCSjVlaGl4NEo4QWkzQTBCa0VLdGllX1Fwc0xEWnBjYl9ZWEVPaHkzVkRkbU1kT2g1cGctMmltcGR2NU55UnNPZkNEeUIzNC10YmE3Y1dkV2FjR21FQWJScHlHXzIzMlF6WXc?oc=5",
+      "source": "WFLA",
+      "place": "Florida",
+      "date": "2026-12-18T18:38:59+00:00"
+    },
+    {
+      "title": "\u2018Are you a dumba**?\u2019 Hialeah postal worker accused of snatching customer\u2019s legal documents, threatening to throw tape dispenser at him",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTGR1NDFfSW5wQmhzNW1EWnEwemV2WFlrZXdCdXFsSWh1TDhIcjQ3dkg3UjJGbWx2UmU0Y2hYUFZUNzRtWHVxZ21PRGZlSkNnSHlLUUN0S0JQRHNLbW5MY1d4UFA5WHA1cVhfaGM3UC13YzBLc1BuMGpHUlF4eDFmSExtT1hDVm1YZzR0UC16djBVanFTa19pTFB6VEY4Q08xMzhKMHlQMGpuWDRITllLZEFqUzczQzZidGxwdENFZ0ZjR1lUOGRHUDFMRktFS08yeEtiNGRZRE1IRG53S3FJYUZCalpTekhGdGxlc0pGX2N1a25BckY1aGkzTVdfTUdmMWJUYg?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Hialeah",
+      "date": "2026-12-18T17:27:47+00:00"
+    },
+    {
+      "title": "South Florida girl who survived brutal beating as toddler takes steps on her own, makes honor roll",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTlk1M1U1Zmg2Y2JaN2ZkODAtV0ZXejNuTG9jNkwtOTVVdGZVcnA4SlM5MzJXVHUxZ3FwaFZ2cEstR0xFV3RTU09sdXBTWkRIdXB5b1FBbkdXdWxMTjgwZVdsTkdPNnUzeVg1Y28wWlZJcVVIOUNkODVoMWY1a0Y2Q1NKMk4zUWYwajFHU1l1RzJJaldaakw2bGlpcDUzX1pHb2sta1RPWjQ2VkZCb3o0bENOWGdPajNsUDhxZnN3X2dFcC1mTjZGWC1aTTVnbG14VTdYUTFubkpzcDg?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Florida",
+      "date": "2026-12-18T16:35:06+00:00"
+    },
+    {
+      "title": "Detectives foil alleged scheme to steal diesel fuel from 7-Eleven gas pumps in Miami-Dade",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOenpmNFh2c3FGblhYOWlMSHNEYzQwcDVxUUJhRnBUc3U0Rlh3dHltMC1pSzBoYU9GZUhqUWN0c0xsWFNGVU5RN2RuQnk0U3JjM3dPajViX2RqTDhQN25tcDhlUER4U2tsUE9keEk5STBkeDRqSlZnckRjN2ZURHNraktWVV80bHUwcFFHVjRXM0MwSWJNeWhHRmVwZVFqdm5VVjFqSVYzWHhtT3FLUkpRRmJkNnhvM3ZZNThTelBCS1FGN0MyN01Xc3pvcw?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-18T16:28:06+00:00"
+    },
+    {
+      "title": "Proposed shipyard to build warships at Port Tampa Bay",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFN2MVdJSEZsT1JCTFBzVWhLVlhPWjhVZlE0eVE1S1pDTkp2cTdPLXVrWm9KSF9IalhvLV9yQWpwM1RJYWhZd2lsM3hPUVJIMHJQdjljZDlGRHpFSkdSejE2aTdPM1NrSTVWMWR5M2JuSi1GQy1OOWVTd1VZQnVSVG5veFNoal93blhNRER4ejBma0l4RG0zOHZsVmhVd19CcVE?oc=5",
+      "source": "Bay News 9",
+      "place": "Tampa",
+      "date": "2026-12-18T15:47:00+00:00"
+    },
+    {
       "title": "Enverra Wraps Up Revamp on 260K-SF Tampa Offices",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTFfZi1XdTdiUk1ZNFdqZHdBMW52aXZLU25jR0wydXVKU0hscWpTZ3lnQkNnZ2UyaVduYi1PSFZXeGVUOERVN0hEeFFyMDlsN0FjMjNacDJZdVcxa1FNd3UxQ25ZSktFMm51UDBWSXZWcmZvQXhHMmNqQVZySVNCa2ZVOEVHZlVtdGlCeQ?oc=5",
       "source": "Connect CRE",
       "place": "Tampa",
       "date": "2026-12-18T15:19:54+00:00"
+    },
+    {
+      "title": "House Ethics Committee refers Central Florida Congressman Cory Mills for criminal probe over $450,000 in cash deposits",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZUhBTkRzeXNFVnFYS1NwY1pERjJkdzNhNEh2YnlFUTlQR3ZyaEt0MVFVR1lFMDhDN2h3X1YtdXZDcGN6bEpWRW5kNWZNVXhfMk1SMlJyVnJ0elVSSnYyX3JUU3BCaTFxcVd2MXNyXy1DWVdDLVlZME5Tb1ljTmFlYUpKbTRuNE91d2xwa0hsQ21yUHlFeGhtS3N5bnI1ZHNBS2hvaXNydEkzd2VRc2hxbzNqdk84bzNiZzJhc0tRUWhJLXdab010b3ZSVi16Z1pqY0hVTE5HdzN1V0F2dms5bEFnemU5RHZpX29Ld0R3RzFjYXB1RHQzS0tab2UwbkE?oc=5",
+      "source": "News 6 Orlando",
+      "place": "Florida",
+      "date": "2026-12-18T14:45:48+00:00"
     },
     {
       "title": "Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development",
@@ -54,11 +145,39 @@
       "date": "2026-12-18T14:33:24+00:00"
     },
     {
-      "title": "Core Spaces Plans 2,000 Student Beds in Florida",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3RycmY3WG54UDFOR1RmVTkwV0FPTDZ2dVJDRTdyNkhGZWtzOUI3alVydDhoZkdPRjZKT1RmVmhKRVpCdm5EbVNuSVRZTjdRcWcyT2RjRkxTckZra29pU21SdV9GRFhhWkVDWm5BeXFjNmNZaVAwZE5FWWJneFJ1TVlJdnFfRjA?oc=5",
-      "source": "Multi-Housing News",
-      "place": "Florida",
-      "date": "2026-12-18T13:54:59+00:00"
+      "title": "St. Petersburg man threatened mass shooting against Jewish people in \u2018neo-Nazi\u2019 chat, police say",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1EtMUgwcl9pSFl5dmpTb25hRUVFX0pJSGdCWkFzbUEwYTVwVU9nT3dyZV9Ja1FBcWJ5dDFSSUliZUpWY2Zta2xqNVlBdkZoRW1ucEFtQ3pvRVlobWI2VkJBQmY1ZHpFOV9BNXNjSDY3LXdlZkpYSktxVlRCWWZnaXQtcWNUTC05Zkl5T0FwazBJYzhXVkdVMFZ2ZzU1ZGdaem1LeWJRNmxjejRXMlhwTmo0a0pvU2xiZlJVZdIBwgFBVV95cUxOeGVHTk5nenhTRVNEbTNRSVZISGh6SVZHSXN2M2dCc1l0YWhpbnZEaGdkR3NMX0loRjZQWWU5bzd4Z3ZjYnl2VmdfODhsTnJ4LVJsVWZRZGttbUNiU3JRNzMzd0VfdkZHVmY1R2pzMXRkQVhjWUhQbUt4TW5namRzOE9mMVRxX0NQdTNsRG9fWTd2YmVJbFlFV0QzWXlsNE9nRlAza29FbnBMRGR2NGxCek5PSjFsd0ozbXZJRGsxQkZGdw?oc=5",
+      "source": "WFLA",
+      "place": "St. Petersburg",
+      "date": "2026-12-18T14:00:27+00:00"
+    },
+    {
+      "title": "Man dies, woman hospitalized after being struck by train in Miami-Dade",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdjY4OHNUbkQzTmZBRlEwTzIzelJIeVBROFpWTmRZT1ZSangxWXlVWFBoM2hoOGkwdDJ0akcyQ2tpY3h2aWx1UGVOT1JOZ0hyM1dUOFM0UU0xV1NXbFhuRjV2UTZWNy1iSGJhdTVvR3BEeWFpbm81V0UtbzdMbHd4QVROU2ZCYWgtOWhsVkdRZ1FiZXlBY3VoVjZ6cUhfbDJLdkxzemprelNLanM0QkVMand3d2tfMmM?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-18T12:44:48+00:00"
+    },
+    {
+      "title": "Man critically injured in shooting in northwest Miami-Dade",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQU8tMjM1TGwzZFoyby14UjZVU2M3endPYVhpbzBHX0toMVNiaWtTSW1CT3FLak9pbzB4ZEcxS2pTdFdfODNDSVhJV01LQkVJU2xlaE1rczdEMzZqZkM0RWgwbDhZR2xEZDlGQnlyOFFLZGNLNDM1bnZFSVZJVWEzRGM2b0F5UU14eUUzNGZkaGpjNmQ4ZkgzdGJ1TDRzdXRaQ0hLZC15Mm0?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-18T12:30:46+00:00"
+    },
+    {
+      "title": "Demolition Begins for 1,250-Unit Mixed-Use Development in Downtown Tampa",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnEwV1ZfSl81Z3dLYjFwR1REOG5fTVp4ZHljTnVZa3VBQXR0U0c4djcxTTN4Z1ZwcHVlYTE1WmNrZFZITUdISVVwWjVpZFZyNll1TGxONnhRYk54TGl4MUJBc0Rlb2M0c2c5VGVuY0tGYUxBcGhGNTgtSGZsQmROR21BVHZ0RlVtOGxaSWZBX0tXMWZ2UWJmWG12X3dGanFVQVVaeG9TVVk2MGhtU2c?oc=5",
+      "source": "Florida YIMBY",
+      "place": "Tampa",
+      "date": "2026-12-18T12:30:21+00:00"
+    },
+    {
+      "title": "Man critically injured after car, cargo train collide in Miami",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWlWTFAwdFR5YU5PZW56blBvZHRHS05MRDE4VTEtN09TZ083TmdjbnhSX2tCYlFjWmdFeUotX2w2UlM4VXFWYVV4VklfZ1lwRG81ek1kM1dOUWhsY0ZvTm43SUVvek5pQVpHTWdXdjlTQndlRmpESVJnQjJwejFXeGRmMkVCdW91N0VMMXUycHQ3eDVmQTNOZ0t5YklJMG1VNWRTUlRJZ3dPeE1l?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-18T12:20:26+00:00"
     },
     {
       "title": "Florida Polytechnic University receives FAA registration for nation's first flying police vehicle",
@@ -66,6 +185,20 @@
       "source": "FOX 13 Tampa Bay",
       "place": "Florida",
       "date": "2026-12-18T11:48:05+00:00"
+    },
+    {
+      "title": "Few showers Friday, quiet cool weekend ahead in Tampa",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVdaOTUyMG94V0dQODdMVWFROHUwM2d4Y1pnQ1kway1qb1FuejNTdmUxNlYwMlE2ZnBIUXNCUm1oSHV2M1JwRGMwQmpmOWxRdmJEcHo4b0paZVprbEZZdl9PV180djczQlREVEl5UVB5SlJ4R1EweW9aWkVvVHotM0lPekpyd9IBiwFBVV95cUxQVGVHZXIzSzg2aWNNdTVNM19kaXVtcXlaWmZHRHkzUWU2ZEZkVFppX1FJa21Fb3lwb0JRVFRnQ1U5UmxHSTJDT2NRdWJ3c3dDX3NaUVNXdFUzdGpxTUJ2bGVpbktJZ2ZzX1BONGlGS0syYzYxR3pXTjNPWnpVb3VKb2s5Q0R5TGVmZ1I4?oc=5",
+      "source": "WFLA",
+      "place": "Tampa",
+      "date": "2026-12-18T10:54:58+00:00"
+    },
+    {
+      "title": "New property tax amendment introduced in Florida. What does it do?",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHdndGNoWElweUI3bTMzRWJibjlpbUlUMzl6OHBFWnQyaW14Uk54V1JKb2VkZDllRGZiaVpicFZDYlE1LThUWUNGZlBIZTY3cWs1d29hVUVSOGNwS01lRXJoaVpCMGdqZkphdXlzU0VaUno2cUZHQVN0ekhvU2NmNnRiSGxmY29pRGRUVVByV1RQemp2VzFSdF8wQWJKV01DeGtsLXR0N2FraEZZQ3l6QjVyN25SR1k?oc=5",
+      "source": "News 6 Orlando",
+      "place": "Florida",
+      "date": "2026-12-18T10:00:01+00:00"
     },
     {
       "title": "Judge rejects effort to block Miami Seaquarium redevelopment lease",
@@ -80,139 +213,6 @@
       "source": "FOX 13 Tampa Bay",
       "place": "Pasco",
       "date": "2026-12-18T03:49:52+00:00"
-    },
-    {
-      "title": "Hillsborough County jury recommends death in Daniel Negrete double-murder conspiracy",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR2M3UzZwd0lsd002aUotQjBtMi1OaEQwOXdZMGhDT092ZXpVclRNMWp5YmFjTlcxcVAxakF5YXV6R1JLRTdNS3VRM21telM5RGtjaGFUTVRmTFI5RTdKaUtWRjE5dXY2dG9PdTV5TlV0T2tUUVRTZmZNSmc3VE9maVlBM0JKMk55cU82VG5KWU00NE9hcGxXd3VVNGViZ9IBowFBVV95cUxNNV9Xb2hBY2FPSjhsNnJvTF85OXN5YlNlSENqTWNkWDZrbEN5Zl9yU1hZS2RvempZSW1kQXZoSXVWRGpRbHhVTXhwWTBLU1dwaDc5ZlVWVVpfQ2NSamUwbzFYajh6c29jRGNRZVFIT0JwbmVxT3ZMZDQ4UUZDcnRmejF2NTFNbDFFTnlVbkR4N3ctelVRTV9uWXRHTmZ1NWxiZUt3?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Hillsborough",
-      "date": "2026-12-18T03:42:55+00:00"
-    },
-    {
-      "title": "Florida child care advocates call for greater oversight of illegal daycares following infant's death",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTEVZaF90c3BZV1VZOV9WTmdJYk53bnNSd1B3bDRMRVIxYUkzdVZxWDhjeGUwcXltLWduTTNmeDh1OV9Ua282RkNqTjliMUd5LXhVRnU5b1lKT3h2aFRSREYwNHNKUEgyM2NPLUowQ09uS1ZuUzVDQ2duSDdpdi1HbWs3cWJnYjdMcVN0ME9RNFJ4Ui1tM0U0TnlEZ2xDdS1vMU9wbDFUckFkQVN1YnV3X1Q4RE5JeHI3MVNCUnlHU2zSAcYBQVVfeXFMTnBIb1c2YTVBTHVMQ3pHNmQ2bFgyS0lOYjJRc3JydGVOUTZKY3g0VDRHa0MtWUREQmxNWjJ4OWZXZjIxbFVuQU44eU10T3J5VkozUmJ2cE5qNllYVnRKQVd2VDFpOFZPMDRpSkZzZWFld1lqLU5FTkJYbG8tc09TTG1kMWF6M3B4WEluLXBDWFUzNTJhdW5ZeFh4aVphS29SUmVaY1JVQml6Q01janFPcERBZWZ2ZVlXZkcwLW16SlRRdWdlSWRn?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Florida",
-      "date": "2026-12-18T03:16:19+00:00"
-    },
-    {
-      "title": "Lee County man accused of threatening mosques, Muslims",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU0s0Nm5PZElmcTNvcDN1a0xnQUxWbGZxd01LMVcyeEZ3TW9tWG1XeWgwcVNDaGdSaENqU29aVURpNk9NRFhPT0Y4aFlzUzBKaEREUTNGQm0tazBtYzBDOXdUWDQtZG9GY013cElFeHUxTWlmUkJnV054MGotbFhUckpMaVZndjRBTmdYZjE0dnhySTFtSllKeDRQeVpXTE9KSi13ek1yOW5iQmFkeFp3eEpGeTJZVTVJbW1NbWJlN3l6Q2VBWVh2b2FoSi13b2pRZ0FFOHJR?oc=5",
-      "source": "WINK News",
-      "place": "Florida",
-      "date": "2026-12-18T02:38:08+00:00"
-    },
-    {
-      "title": "Meet Florida\u2019s new generation of snowbirds: Younger families embracing life on the road",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR251eGZfOThQSWxBLXRCa1RpM1FPRUdhc0V6N3RnWmcwdjhwS2o1RDRzVTV4YlgyUDNQaTNhWTdnNVM2ZFBxVXI0amQ0SUlKMXFZQVpfVUc0dkM0azJSZmN3c1lhbk1tWmlKN180RU1RUWtKbzhOZm9pZ21lNmVaSnZrTmNPNnVhbTNtU0lDZE01XzJESmU0ZGl3Q0RQQTZyYnd1TXlyVDhiUdIBrwFBVV95cUxNWHFOU3RUX1BFcTR0NTN5RlR6QjU0djkyTmFtV0gxZXYyNWx2U0MydTNyNzFJbkdndDF4eWptNVJPVFpsM3Q1MXBmX0I1TS1BTHYzRFRyc0xON0h0T1pxRFVTTGl2SUxNRkhWc0ZxS3p0ZzZsMDlkWjl6U2p4Ti1zVW1yZ0dkYUhSX1B0VDBNMUxBQy1lWW9mTU51ejUtS1JHcFRQaHpzTWt6akg3Rksw?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Florida",
-      "date": "2026-12-18T01:23:55+00:00"
-    },
-    {
-      "title": "Operation Christmas Cash Out: 12 arrested, 232 illegal slot machines seized in Florida",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTZ2d2dZY1poWklNbXpIUXM4NmJIcHVWcjNkbjNUZXVLaG5fRFpIbTVhNVRYM25sd2RkLVVCT3V3d0ZfRFVpU21paGlUS3cySjVVVXgtMlEtMEd1U2tkRmFqelBlWXBuWmtzdXZwNnplT3N0ZlhURkExRkVTWTFfVlA2T09rMmNnMzdUd1I1dmZqWlVXTVFHVkpnclpERDRDZlB0NXFuRHVrelhBa0tjMWFB0gG3AUFVX3lxTE9JSjNka2F0TE92MkxhUjRLVUdVc0FlOG1iQkRTM1lpbFdqcHVwaU5MN0lzRUhkbjBQeHBhZm9yTkFERGJCOHFLYTRzQm9BdVM1a2c0ZU9qSmdtaEM2MEpJVEtFX0hiYTF0Z0JSUnpvdTN3VjQ5RXRiRzZiNzhma3AyXzJ0aGJiam5aM2c2dk1XQlptSk1lRi12cWIzQTRQaF83azAwVG1XMmlzM3REdlhhT0lmTWZzTQ?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Florida",
-      "date": "2026-12-18T01:12:36+00:00"
-    },
-    {
-      "title": "Political Connections Florida December 17 2026",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZlBUbVlZOGx1azdySzhaNHFQSnM0YkZaRGNHTEhvMFA5Y0NBNzhCYW84bjBtNG5fNUQybThHcW52am4xMXlwOE5TUlBLVXRSNEZxc3d1dE11bE52dzE2Wm5yV1ZrZzhwTDZCSW1GSkxlRUZ6NTFHamhuTENQX19aSUtRYktKMzhVZFQxMms3X2hpSDQwdF93UHVqQ3lqY2xxMjFuellHQW5YeFEwa2c?oc=5",
-      "source": "Bay News 9",
-      "place": "Florida",
-      "date": "2026-12-18T00:30:00+00:00"
-    },
-    {
-      "title": "Florida hemp lawsuit: Businesses fight to bring back THC drinks",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWd3MzVFSlFjUEdEWkwtejJKZzJBemVYZXl2MGMwWmRDd1p3Ykc4dFE3QXUzTThjUklCNllRVmk2NzljQUdjaGwtWUctSURHTDgyRVpIY1NxRmFzVWpOMWVqU21nMTRYaWRVZlFMVEJUbGtLNlNpem5oRDcweTBMdnpfcGhUdlJkZS15V2p4WWlYalZX0gGaAUFVX3lxTE5iazlUYlE0S1hRUWJjd2lEc0dnWkZ0dVg1QzZPYmVsVDNUNEtVMmlGOHFpejZuMjNuQkUxV3REd3l3NEV6SzNtWkVKbFR5MTJNbzM2azVfalA0XzNjR0tQZ0N3Z1JQVDZTdDFXMW9nTG5rRkVkTXQ0U3hJdDV4R2c4U2tJTVhWOVl4VDBxSlJoMEZucDYwUTBfZVE?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Florida",
-      "date": "2026-12-17T23:49:44+00:00"
-    },
-    {
-      "title": "6 arrested, cash seized in Jacksonville Beach illegal gambling raids, gaming officials announce",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObVJUZ1dmRGlzWWdFREF1enAtTmp4NHU1NFVUQ3psdGxsVjNQMmc1em1ydUpLVFk5a2MyQy02Z0NmRkkya0dzNDI0Z2luXzJHMGQwVF9Ka2JZR0dDUnFqbnJoREhBNGdjRHM3TTFDQldQeGpZMktiLXV6bDBPcFUzTnAxQlRRYXRlTVV3VWJsR2FWVVRJX1BFa1JyYlFCSnJlQ3VILXVBeHlFeDdwNzl1aS1mYWV3Y1VEVExGTEY5QlowcVNtUkU1WUtWRTBaN2h0N2lGWmdEc0U?oc=5",
-      "source": "News4JAX",
-      "place": "Jacksonville",
-      "date": "2026-12-17T23:02:25+00:00"
-    },
-    {
-      "title": "Flooding in Fort Lauderdale leaves cars stalled, businesses impacted",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGNyOFZ6QlpIejRXblhWMTM4dnpsSnl6ZjJvWk1ZV2lIWmpWa0hUdUpZYmZOWmpET0lUYjBmQ28xMHA4cjB3ZjZIdWtULXQtcGNfNnJZdmljSVpnaEpraFFRVk1PdjZOS2JzV25OVndrUUxsWG41SmdCdm5lLUNESUtmVXVWUmxkdk4yaWZtWkR5aE5oaW1NMENGWG5CNC1vZGVWcUhhSG5ibUE3MWNMOQ?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Fort Lauderdale",
-      "date": "2026-12-17T22:51:16+00:00"
-    },
-    {
-      "title": "Florida People & Companies, December 18, 2026",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTW5hT1hjRS1QaV8tM21fejBVRWVJejZVUFIzVlpjcEU4anBqZEFpY2VGZUNkbzhkSnZSVWFjRUtSTUtDQzFCNEh3VjlDQ1lMX0NUdVhoWnVZQ0VjNnoyOGZvSllydVNCR0hWMFkwZHdPRWJzelRVaUNNYWxIMUNsTXJ5Yw?oc=5",
-      "source": "Connect CRE",
-      "place": "Florida",
-      "date": "2026-12-17T22:44:16+00:00"
-    },
-    {
-      "title": "\u2018He can\u2019t leave here\u2019: Barber\u2019s CPR saves firefighter\u2019s life mid-haircut at North Jacksonville barbershop",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNHVZMDBQSVNQNkUxWlppYzA5b2JYclZvd24zQXVaYndSNFlZMHFLZm5lR2NCZlJLajc0bzFJVXIyOG0zQmVpbTZmVXRmdWJnWjVBcjFxQnZXd2FyU2lDdzVVbEN3eXN2Nl9JQzBONDFxa3EyNjh5T1oxT1ZPSmtKcGFVay01azgwdTUxbVlNZ3NHa2wyd0JpME5RUnlvb0Y3M1M5UUNpQTlEVmVGaS1ZV2hJT1lKWDI5RGttZU8xV3lBTnhYVUhjUmZETnhSaU5KUTkwVg?oc=5",
-      "source": "News4JAX",
-      "place": "Jacksonville",
-      "date": "2026-12-17T22:40:47+00:00"
-    },
-    {
-      "title": "A driverless Tesla Cybercab ends up on Miami Beachwalk, stopped by witness",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeVpQSWtMQ0lYQXR4UGtUcWxtenNhUGVMeWV1SzNlUXR6NHp3MTd6UXhMUm55OVZhaFFqQ0RXZHozUjJMR2dzOGdCZFdEa1Y0Wjh6bVJYX1lxZkxrV3VWcjNiaXVHNGxuWDVmMXMwQ19sZ1QzNXk1RE1HYndDTnRDN3k3R1ZxbTJrbzFaNndiTDJHYVI0UUlXeU4xVDgtN0VZaWFFQTlVYTdmSm5WOE9LNmxwVTJ0cGlHdlMwRA?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-17T22:39:04+00:00"
-    },
-    {
-      "title": "G20 deal has some in Miami-Dade looking to the stars: \u2018We\u2019re ready for the future of space\u2019",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWnFtSnZXQmVpVWx4ZjJDcjk5dEF3YlJxNDd5SzFYbUhacllVM0wyZ2F5d3NIQktSazBLTjlkNTlwcUlaVUtJcUQ3NUtBenNqc1B1WlpKNEJBX0RGQmt4WjJfdHBqOVp5bEh0blpXTl9aUWdqQ1lQd0RwLVRkOFhDNG50X0hhQ3dNWmdVby1uWndjaklKVjB5azVmYjhKcTVEUHJHNlpyMFRkWUo3RExobHdrSGI1ZXFwMTdTUVVoMHBlbHhVNmY2US1ibFM0Qmc?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-17T22:10:28+00:00"
-    },
-    {
-      "title": "Florida Gov.-elect Byron Donalds outlines economic priorities ahead of taking office",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXNUNE5MZUFaRG9ycm44SlcxNVNtLTdtVVV1V3Nxb3JpMEJtQ3pfYVJKTGMydnlISEpJRFpnU3NJMGhOQXVxc1dOTGhhcDVicU8xcmxwMDdVN0FSUkdfZ24zV1NfWmdraFJxZ1hZWlFuSDRLQ0Nua1J5UEdvUi1xSW4yaG12YnF6MTB6MXRMTVlPbmNFS1ZQdGpCUUdQNEt5d2xDZ2trWUJNMmVsQW0yYnZsMmxUQlJwT1RoRmpsRXFYYklMZ1lZRS03SHRoUQ?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Florida",
-      "date": "2026-12-17T21:44:28+00:00"
-    },
-    {
-      "title": "Miami woman accused of throwing rock into apartment, striking woman in foot",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWtXSEJGcWRnUjJPNmJlU2NwQ2Z5NGtDZzVKZi1ZanYzWTA3c0lJSkd1VzFKcHVHMEEwY05QbHlZaWJ1NXpEOHNaeEVZMXlkLXRJRmZ2OEVlekVwYkd4R2NCamxMRDNXUHRrTGp1Mkl2b3U1clBfYUJvVGwzcExjMGJ6b3h5S2ZrZ2VIZHlqNWxRaVZqT0draFZyZlNqaW9BbnVhTnpXa1lBRHhFWnRsTEdIVlZmQjlwaVVUaG5R?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-17T18:06:48+00:00"
-    },
-    {
-      "title": "Jacksonville man, 2 women charged with street racing on Arlington Expressway after officer clocks vehicles at 100mph",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQUIwemVWb2pyNmNYaC1SdXNNRkQ4UWNFeWxuVVM4R1p1cXh5bkk5TmxpTHh3Q3BWMndKZW5HWDhRZmhkVU1rS25BMTBxVnRpVTdrS0JPTXVnZ3lfQ093emJmNGxsQVFITkFKckE2M0N5RmpYYjJoM2t3YjhjVDh5WmxMTElzVlNtdWdqdThVSE1MS1lSVS03MjUxdHlRZGF5VWFXSW93WUNvSFhXVDVvcXpJLU9xUmlDN0JPZEdEVExpbG14bC1SOThTTmtiYkVUSEg2R1k4c0FObVlTVk1USFRyZVQ2cG9NX3J3MV9temdqWFF0bGc?oc=5",
-      "source": "News4JAX",
-      "place": "Jacksonville",
-      "date": "2026-12-17T18:04:50+00:00"
-    },
-    {
-      "title": "Miami Heat brings Christmas cheer to local elementary school students with toy giveaway",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTng2LXhfTXJBNXRRWk1QSXZOeGdURE5oenhzRnBpZDVBRnJ1R09JOElHaGFCblFRMEozZTZBbk1YM1N2cXlwYV94N0JpNmVKOXlEeEN2UEEyQ2ZVX044SFl1Y0JuUk5zOC1kY01VR0ZsTm1YeHhHalg1NTE2LUtOdUxwWThZMVIxbXBUc3p1ZUc1WFRFRURyUC1xdUU2U2ZJMlI3VDdmakJwamJYbXB0Rl9jd2VFUzJwNU5OLWl2TWlDSG95M1RmTzVaZkZRdw?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-17T17:50:26+00:00"
-    },
-    {
-      "title": "Newly released bodycam video shows North Miami police shooting; officers\u2019 use of force deemed justified",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUJJUEp2dzlCN19WclBZMFM1UHN3endPV3hKU2U5NFZPR0E4R2tUbk9BM3RyM1RiSmNUbVFNcFRzeG9tMTdtbG03d2NMdzBwWUgzYlBaMWx2MDctdTBoSnUzSTJmN1ZTeW82cXBMTnNkcU9OVmZqMUxXaFFJd3htWDlHYl9LaTd3VF8wSFVxbWJBeUt6RUx4YWN5S2dsZlJkM1I3Y0c0bFdTRElIMzllMW9NNzFvSHVhczRqMXZTZlR5UWZVUWxuZTNsaDB6emJnU2VMTG9tYWJGSVJLUHdvZWZB?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-17T17:49:02+00:00"
-    },
-    {
-      "title": "Miami-Dade man pitched 20% crypto gains, steered chunk of victim\u2019s $294K to gambling site, cops say",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbC1jUm4yTEhsTExPcEM1cWpPcEJJWlRTMVRsTlljQkFXSkxkTVBCRjZ3M2lzRkV4TkJxd1ZkRU9TOFpwQS1FZlQxTmRyUE9DdnpPYnEyTnlEMmVsdFBmVlZibGtpUDYtOWFWSnl0Z3dKcG1KV3ZoWWdld3g5anRaZTZKR054Y2FHeFNIOGlyTHVWcjBTWVB0ZWdiM1I0ZGx0SlFFXzlaSWExSFJHQnFiRTY4VlcwSFNoU3VKRVFaSV9yelQzYXo3RVZGYm4wTXNuVDVnQTNNUzY?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-17T16:54:41+00:00"
     }
   ]
 }
