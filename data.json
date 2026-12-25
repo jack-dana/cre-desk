@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T11:38:14.082900+00:00",
+  "updated": "2026-12-25T11:32:20.282325+00:00",
   "rates": [
     {
       "name": "Fed funds target (upper)",
       "value": 4.25,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "monthAgo": 4.0
     },
     {
@@ -15,9 +15,9 @@
     },
     {
       "name": "SOFR",
-      "value": 4.17,
-      "date": "2026-12-22",
-      "monthAgo": 3.94
+      "value": 4.19,
+      "date": "2026-12-23",
+      "monthAgo": 3.95
     },
     {
       "name": "5-year Treasury",
@@ -33,12 +33,131 @@
     },
     {
       "name": "30-year mortgage avg",
-      "value": 7.15,
-      "date": "2026-12-17",
-      "monthAgo": 7.28
+      "value": 7.21,
+      "date": "2026-12-24",
+      "monthAgo": 7.21
     }
   ],
   "news": [
+    {
+      "title": "Orlando Health confirms cyberattack from A.I.-powered hacking tool",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlBxcER5NDR1VTRMS3RFa0czSzlocDRSZlNNWk53cXdnLURDTV8xN25aWFkwZ2xRQ3dvcjBCdTNfNWkwVl9oaGxvTGlyZlZsMzJrV0dOZ0hmRXFhbG9vRzZsMmFudVlzVHVBdFdVVGY5Q00zT2V5NWk2U1dYSUdySHNDczhid3ZfREd4Yi02dDlIOEFQdlBRNDdxeEJMcTdNVFBPd1ozS3ZMREtFX3NGVG44X0hJbjQ?oc=5",
+      "source": "News 6 Orlando",
+      "place": "Orlando",
+      "date": "2026-12-25T04:18:25+00:00"
+    },
+    {
+      "title": "After losing their home in a fire, a Jacksonville family gets an unexpected Christmas surprise",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemJDN2ttWXlmOGQ0WXB4d0lqaWJ2Y3Iwa0hKQnl3eUpBSHU2b1JGUmw5M3FIci1BdVZqN0VzdDZLdDdaT0N0eERPbG5xRGpzaG1zeWs0elpVbDVreDRGWGJMVzhaYVlyekZsVW9TbWVkNUtYTTJ2S0U4cE92TGx6TDR1NW43TndJSE5aQlJvMjlQRGpkOTRVSVUwRHJnaDJ3SmtPRWxNVHhxZGN0TkV0TGJwU0JaNVdidF9iN05SS1VoX0xrbnNBc0VyTHlNenFldGc5dlJzSFE?oc=5",
+      "source": "News4JAX",
+      "place": "Jacksonville",
+      "date": "2026-12-24T22:15:16+00:00"
+    },
+    {
+      "title": "Fresh out of prison for exposing self, South Florida mall masturbator strikes again, cops say",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd0tFSzhpaFZkMks4RXJXTllTejFrZmF0V203Z2trNWVaaTI4N05YZmt2emdIc25iUFpwQ2swdjlXLTNDcTdxbWVxZzZDeXZBdHNIbVJycWhlbTdjLVpQM2dWSnZiVzRRejRBVy1FeFZyd3d2SDE1QnlDZEVZUG9abDZ0RlI2emdMN2pKWmNUd294OGo0bDRIdlo3ZFdLUmIxcmxFRURhcU1WV0xDODhaVmF0ZVFoSllZVzRNRVFWNlc0VHRMOTZSQ3dlTmtHRXdzVnBRWQ?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Florida",
+      "date": "2026-12-24T21:36:08+00:00"
+    },
+    {
+      "title": "Florida mother charged in toddler's fentanyl death: 'Enough to kill 6 adults'",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc3o1VDZfNXRmRW1VR0txWGhnRy1EalVKZVFITnY4T2tPWVl6WDVOdDV2cTk0cDF1RDlNMDk4ZW9oNU5xRzZaLUZDeDFlMmZkbFBpQ3FJZVBjSktydWNJUTF6SVBhaUxocm1mbmJiMzVZTVZGeHIzZGJJTE5TTkwzUTdGNVpkdnpkNUo0R3c5bE01Z9IBlwFBVV95cUxNYXJMUjFlT284cFFheWtMdWJ4R1loOC1SZ0V5Y09Ld1M0cDd2NFZTWlV5SWlPZWNPTVZFeExKZlplLVVONVBmT0Y3MHBVRlpxOE5XbC1tMlpWUXVmRlhGWmlpUjladXBuQ2hUY3lBSzR0dVlrejBxdll4VjRhNHRYWkRRbkVhSVhKZVhuNHdUdUFYX0VpOUln?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Florida",
+      "date": "2026-12-24T20:37:29+00:00"
+    },
+    {
+      "title": "Things to do in Jacksonville this Christmas weekend: Dec. 25-27",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1JITk1vTlBTN1BRUHJGSXZvZUYxc0NPVTFQTC1zS2ZXOERQSUkxX1RBVDRwc0ZmWFdLOEs2TEIzRmd1Tk8xM1YydkZvOWUzMUFrNzd3Zlh3ektoYWkxWUZGY3lpOU5YTlM3TnVmeVQtSmdKR2VKQTUyaWhMZHlNYlN6blBHZzJRWkdhNHJHakNzcFJvY2hIbE9nUzl0alJZeVdoWnVJYWFOallWQ3c?oc=5",
+      "source": "News4JAX",
+      "place": "Jacksonville",
+      "date": "2026-12-24T19:05:59+00:00"
+    },
+    {
+      "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
+      "source": "News 6 Orlando",
+      "place": "Orlando",
+      "date": "2026-12-24T19:00:43+00:00"
+    },
+    {
+      "title": "2 arrested after baby found unresponsive in toilet dies, Florida police say",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0lPU2RWMVJmcE1uYVdLenRkR1pya1Y0bmljSzREbWpVV0czTGtqQnU1QXlLd3dGaExmN1BiY3dwZkRWczhEaGFCTmdvT2hibW5zcGNrQUNYMGVQb1J6QmtmR0hZWE84NGVEY2NuLTVKRk1GemxPTHdhZ1R4RFlVUkoxT0w2eDBqV01aV2xVOWFyd2ZCX0RseW1DRS12dUV1cjIzVm92MVlsS2UwRVHSAbMBQVVfeXFMTkhlTmU5TXdsWnFzU04xX0g4YUw4UW9ZUzc2a1QxVUxGdzRiTXQ4aWpTczRVS2FzV3FLN2diYTFPcnByWnlfNm9ZZ2Z0THdLSldmMk12LVdSRmVMSmdwR1RjLVFlaGcyYjh0elFCallpVEwxZjc1c0hOVGYwdVFLdVN6OU9QVUVkSHpDbUR6YVRrTXYtU2F6SHNWZWczelNqTjRoektTMHVqWVdfeUNmTDhScEE?oc=5",
+      "source": "WFLA",
+      "place": "Florida",
+      "date": "2026-12-24T17:44:25+00:00"
+    },
+    {
+      "title": "Police: Woman surrenders gadgets from business helping her to cheat on Florida test",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX0NOSE9veXVEUTNEU1ZpWnlMY1ZFQ3pzOGdPR2NDSWRWTkVKMy1pQUNjMW53SlhXNEZLSlc4ZXgxa3ZCNW10b1E5Q3VpQm5qcGV5ampUNG01SUJ5Wk1pZ2RyVWtkVWVRMEdJNUYzNUJGc09DWlVjNDZJeWZfc2x0cUhGWjA3aVh3bVNRLWtMeWJINFMzbzAxX25hc1UwUG5EdmVoNkpfWmVZVjV5Z0hhc2F3LWJiTU5wSEJNZXVoRnc3YTIweXdYZXFtVkNpdTZ4d1o5cXBNSHJpT0RZTmhKUw?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Florida",
+      "date": "2026-12-24T16:37:37+00:00"
+    },
+    {
+      "title": "Ex-Miami-Dade charter school teacher accused of sexually assaulting 13-year-old student",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORDJIeXdGUC1vbm9Mcl92YXVqRzdkb0U2SWEwX011SmRyakRJY3IwYTVGUjJSNW5VMzBaYkZGYl9zQ2w1OTRfWFZVVGZ4REVBV08xYjFYeDB3RHNHOWktLWZmcTlKd05Ua3dzdkNqVGMwcnZmWHlkRWhQdFBwRjNSVHhhbVRxb2FldXVCb0liVHJfTUxBMkZSYS1tTGR6VjFOcmMzeHhRMXdzRG1KZjJDaWlUQ3Jici1hX2FMV0hXaEJKcmVObjBVTFREY3NMTzQ?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-24T16:31:47+00:00"
+    },
+    {
+      "title": "Florida People & Companies, January 4, 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLW9XbjQ5OURXcUtTX01BVmM2YXk2V3FRM2tsY0lKNngyNUVHa1BIb0MwNVNETWZMd0duV0dRYllUQ2hhWVFRUzN5c3dRbkg3d0dYY3hnRmc1ZzNpdUFIYm1XUXl0OGJYUllLbGFlRjZmeG91dEt2MmF3eF9mR0tXLQ?oc=5",
+      "source": "Connect CRE",
+      "place": "Florida",
+      "date": "2026-12-24T16:17:05+00:00"
+    },
+    {
+      "title": "Storms, heavy rain and a blast of cold air expected across Northeast Florida, Southeast Georgia",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVHpVYWNXd1pES1EtMXh1NFRlQnEwVTdkNzdkN1k0Yk1hUjBnVHZoVmUtRmVUWlgtLUxSOVlMYWxYVm9aakEyYjNOUVVSQ3RMcUh1YTdhMFZzSGs1WVlzRkpWUllmOFlORV9YSGJQNXlIN1M5WmpOemVTb2t3Y01iZVlmSDkwVE1NLVZROFNGa0xFUkVyTzhpX0JrcmNyck5HbzZJQXZ2Tk1scjZTeXZTSWJYckhOb3NTcUFzeVFXXy1fRkhpWG01YV9TbzV5cGc0UWNfYQ?oc=5",
+      "source": "News4JAX",
+      "place": "Florida",
+      "date": "2026-12-24T15:14:00+00:00"
+    },
+    {
+      "title": "Former IT director accused of defrauding Miami-Dade company out of $252K",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUV3R3YybjJya1F2cEJNeWJYUmhWa1RacWlENEoxUmNkbERyc2FyN1ZFTklXMmpYTEZ3RkFvYUFWdXptNmUzdjJkdFlEM1VSeGIySzZKTTRKaE9Vb3BOX24zZGNfZDZTSlpxRmhpZjNsVlBLbUxmcHpVWTZybEp6dlNkeWMtOGE1MFM5VjRscXJVdXc2UmQ0ZjF0R3lIdHFnSW9jZFRoWnNiX3psODdUS2drV2xyRk9MYkE?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-24T13:53:33+00:00"
+    },
+    {
+      "title": "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUV6a2lxRkFUbmsxcWdUUzRITTFCandfd1EwZmZyUF8zUDlsNUxybVdCOVNSdVhOV0Y4MWRyeFZOUHM3QnY3czdadnRfV1BicERCWUdoWTJXVWFMOHZMcFl6RDdKdmN3MlFxSXB0N0NkM0lEeUlqbDZUbl9wdTdUWU8zWndFeUhJc0R0MVFrT05SUmpzN1VOYUZlTjRWWnU5YXVXYlMtbXY3Zm5WVTBDel8tcEx6R0tYZmRSY1QzS0RIRDRlcnpCRWlTdmVrc2Rm?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-24T13:18:39+00:00"
+    },
+    {
+      "title": "One West Twelve Residences Tops Out in Miami\u2019s Historic Overtown",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFM3RXhfWGZ1U01Da0NsQW5xUVVVSkNEODk2TzdWWlFJNmtTdDFyRWNSTTdQN2hBRldQS2ZTalpYekk5aUxveW9aRWxyRlB5czBaMDRISFV5aktYcm01bFNpSHJWLWJERjNtNG92aVZKNjN2cHk3ZXJxUE9JTzR1LVQzUjNxNm05bFhUaVF3aDRDSlBwaGNBdDJ3YU52ME4waWVz?oc=5",
+      "source": "Florida YIMBY",
+      "place": "Miami",
+      "date": "2026-12-24T13:00:16+00:00"
+    },
+    {
+      "title": "Man arrested in Alabama in connection with fatal shooting of woman in northeast Miami-Dade",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2NKNTJvXzJwZzJjWEhsREZOMFdDRUxXdDBzVWJLa2pFV1I5WFF5b2V3OEJ4bjdzUFBIVDJqaGR2bEZ1SURWdWt1RlNZZHIxMWJ1cGZvLWZVQ1M4WGt1TnFZa2JoODhySlE5M3dzdkYxVkRaeEZKWE4wYlRCVWJMWmJRTzU2NUl0UGMzTWpTWWZFVDlvTGkzOXc3dkViTFFYNndjWHNPOEQ3eXUyTTZ1djBxQjR0cFNQcUJtVy1oS1g3RlE2T3J0YXZUM29YdFMwSFpz?oc=5",
+      "source": "Local 10 Miami",
+      "place": "Miami",
+      "date": "2026-12-24T04:46:43+00:00"
+    },
+    {
+      "title": "Sarasota keeping close eye on flood concerns",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcDRDUnBXQUFQcVJDaXpWNEsybGpNaExDVHBiZzZLdUdVMFZtRW9id0RvQ2NfSWlqYXRGeG1hS0RjVDhEZnE3eDVOMUQ1NjllQjZ5NTNBM3VVbGd6U1lDbEQ1SXozT0tDZUpsT1V5eFMtdTRMRVZBWURwcjNTaktrQ0hCd2tVOGpCcEtnOWJBRVPSAZYBQVVfeXFMTlRKMl9mXy0yQmQ4aEFYVGFha3ZTQzFvenRjRXAxSVJkN0JHR3ZXMTAzSTRUUnJaaUU1VE9qVklEV2FrZzE5cGctdEdZTFdON3U5bk1mZ0dlWEE1Rmg2SS1CSU05UU5kQlUtVmMta3JFcjE3QmtPZTdmUFc5VG5RWGV3ODVSNkdxRFJPQ3E5cVJBV2F5SVZ3?oc=5",
+      "source": "WFLA",
+      "place": "Sarasota",
+      "date": "2026-12-24T03:55:04+00:00"
+    },
+    {
+      "title": "Holiday travelers bring patience to busy Jacksonville International Airport",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEExNTRmeFFwNDhiWDJETUV3eDhKSGRVVkNMTUUxeFV2VGJoZEppSC0tdHQ5TWxDX3FIYlJtRFFPZ3g1NGN0bG96MlVRREUyS2xicXhPRjVwcnN5a1ZNR3pGMGpZMWRDVjZwV0RTZ25GeER6WExaMEtuTlZZWlBSNE5IUUl0ajBJSF9oYm5NT1FSNkdIcG5kR1VtODlIUThLYlg5S1p2NUZ4U0p1ZHRfZi1oeUMxeHpUMW9aUzBBUHU?oc=5",
+      "source": "News4JAX",
+      "place": "Jacksonville",
+      "date": "2026-12-24T03:43:32+00:00"
+    },
     {
       "title": "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUElibWpVSDM2bldrR0p1ZnF2SjkyVEtMV2NJT001b3NyRVNsV253SGc4T0NEdE5HcjBUZEFkbkxvMHBUaS1EY2Q4Sl9ZejdmYWsycWlGbmZ2cWV0TS04a2Q1SElMbkFLT1dWcUNRZUJPT2xrYWJhZU01MUFXY01zY2JFTWRMU1J1cUJBWTUtaW56d0JZWFkxQ2tfdGx2NFBSVzdhQklldG40VVBTdXgwS1Ywa9IBuAFBVV95cUxQMUNpdHE2Y1Y4djlsdkNBaVlfY1J2X191UFo0X3NlR0xpa1dFeXFRTFJpTXpILXRqMnU5VFU4OHk1OW9RUkJhVFN2TEw0WDMxZUNMVmp2dk5CRVB6Q3dTZG4wemtULV9NeWhhajVwU1hNSXpfTWdUQkpvdks4S0YwaVU1NHQ4QTlHWnkzbTFlZGZGWGZxTE14dWs0QTJLOW1Gb0dTZ2VTRGh0X0s3RG1jZ2ZVMklmNjJN?oc=5",
@@ -47,18 +166,18 @@
       "date": "2026-12-24T03:39:17+00:00"
     },
     {
-      "title": "Man critically injured in shooting, child hurt in Miami crash",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWJXWEt6SFB0dDd5Q24tUTRwZmxROVBWRG9kWmpCYm9nb19uZWpBUFJCSTdWRjNWWDNfQmFZOHU0cjh4TW9PTmVyeDdYa0RVdHVwTUpSZDdFN3QyT2cwWVoyWEZtZ0oyQkNpTWZoN2ZrS1pYQ2FBelpHZHdkTFNrNy1pRExhZWFKSUhTOThqbXlTQzBVRmV3SjY5RU5ZTHVjWW10Y3BGMjloRTg?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-24T03:19:55+00:00"
+      "title": "Unsolved 2021 murder: No arrests nearly 5 years after Tampa man's death",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDA3SEF4empWOGFHcXRtNTNDSTc0SDROMHBPOUVTc2tJcFNIRmFoZ2RLS1Q3bzFRTlp5Nlc1YlRCVkJpaE42T0tlYVg0dFlyMG9GMkowa2FRVkpsTVllWHRScDZxXzdlSE5FLWpCYXNsbFFFUlNqR1lKb0VmSnZBUURTMUpMcU9Nb3pPZUVSZGNhOEwxU05lcUVGWlZUc3Q4NmfSAacBQVVfeXFMT2Zxakc3bE03U210cDlUUW5vRXZpaDlCUS1rTklhSkNiY0Jkc0RDQkV0YS1ILURHRDFRQURnQzQ5eHBZenNaTTkxVHZEUTRweXpJcXliUWl5cUJVNHNSOU9ySjRYWHBJWXlRem1adkNVLTFIeEpyMk5Id2xRaUZJaU9IdEsxVDBDbEJ0bVN4aE5QUDF5Ri1mZmlocG5hTktJMVVFRklNNVE?oc=5",
+      "source": "FOX 13 Tampa Bay",
+      "place": "Tampa",
+      "date": "2026-12-24T01:22:48+00:00"
     },
     {
-      "title": "K-9 sniffs out drugs on man riding e-bike illegally on Florida street: deputies",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0IwWVQzOHdfTW5VOTFsMFo1V3NZbEh6Nnc1Tzk3TXdHaGZZa0g1Uk5zMWRkWUVCQXpHNzdFN0N5M1Bub1dVUnhCV2JLeTRwMjMycnh3MGMyV1pmLVRYNjBsOGhxTE9ZYXNPMVNKNl9rYm5OaHItdktoQW0xT21RbDNZeXI5ZHg4VXlEU0p0dTg4bnZFSlVHU0xxZjNLNGZvXzNsYmY4aUJTVFVkZjR3Vk9LWdIBuAFBVV95cUxOM0lXYmNqOVJJelZuRDZsbVFwTkpDN3hpN2JCZGJQdEdwdWd0VEFHS3pPYm95UXdmbVpuckpQUUg2ODIxX0k5bW40R2xnOHE4ZjBYaE1MNUZEalFiNmZPQzdCU0hTbVZ0ZGNneTJBVnpTNmVlOWxoNjZ5cU1QcU5lWFZyVEVnTnk3cWpNOE9BRmlPb0Ftb2RuTWx3ZTJpYVVFUzFXYkhKYkJvNjZNNnlWYzhTNzNKakx0?oc=5",
+      "title": "Answers sought five years after deadly shooting of Tampa man",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXhWNVhWRzZJcDhfRERpTHBKU3VSZ2w5UmZMX2RtLVgxc2hncFpfRjk4WmhMNFlSbkRpLVFuanJDZ0QtYmdvaW1fNlA5NDJLUVctRllhaUtzV2xIdjFFNGQtWDhfYzF1MDJGY2dza1FCdU5nNW5EX2NOVk1oNWE0clF6dW1RVXQ1eVFHTks2ZVpZaWNBTFo5c0ZrRzdPQnNzWGpYdms5TkbSAa4BQVVfeXFMTmhZTFhNZncxajJlejFyUnlIWHR2cFRVdHNERkE2cFZvUDRmOV9VaHBQQVpEc3NrRzd3TU9FcEs1WXlzeW1BcmVubUV3ZVVmQXI1MHN5ZHE4bjdfVzhBa1BqUGRSazdSZWt5OWMwcHNSUEpQd1JhNmNLMHNEd3dBZUpfRV95LVdPRDR6dVkyaEtxblJwZ1dPYnhETnJnaE9WQlplSmRjWVBBOVN6bVNB?oc=5",
       "source": "WFLA",
-      "place": "Florida",
-      "date": "2026-12-23T23:57:51+00:00"
+      "place": "Tampa",
+      "date": "2026-12-24T00:27:04+00:00"
     },
     {
       "title": "South Florida's Biggest 2026 Commercial Real Estate Stories",
@@ -75,144 +194,25 @@
       "date": "2026-12-23T22:58:06+00:00"
     },
     {
-      "title": "Man arrested after firing gun into air Friday night in downtown St. Augustine",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTzRPbVdCZFNGLUdPbnlxN0ZxWWJRejl6cU9VeU1LN0JVWGlsZExYRmR6WnA1SHRhN1QyaEktWngzeGVUUGMwQnBJNGowbFBtbE43VWVUWEstQTEzR2V0SHo4RzZSbkJ1eWtZaVdFSjA4UnY1a1Vnd0VXd3NYZVMtV0VPYWhNdk1wS2w3Y0t3bHg2YkNnU3B2bTJEYlFOWGNBTEhibElhOEVJMVRFYjZuZWMtVWladzYxTllYWEczUkJzdw?oc=5",
-      "source": "News4JAX",
-      "place": "St. Augustine",
-      "date": "2026-12-23T18:53:55+00:00"
-    },
-    {
-      "title": "Florida man arrested, accused of setting fire to friend\u2019s cockatoo after being bitten",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcW9rRWVnOWhTSXRwOUo0YlJvczJLRXdmc3JSTFpVS3NGQkYzWFpLZU1xLVZyMUM0VEhyTU5YMVJPVFMzQUREUXg1SkYtZzBLYklodHllY3lKTGpKSXlzUlV6WHRQSGE0THhZUnFIWTdDbHJwdkhGWGFFTFI1aHRWMWNVSlotMUZuaW13Nm4xdmdLNHhUcC11aGduZW9LRk9ma2tRdW1tVzVRNUpB0gGyAUFVX3lxTE9uTG9FMzBGSkRYMl9yM1ZkMHJiTkhGeUFObUx1c2wyM1VsUE5aSHV0V0ZqVFpnS2lyVEJEZXV0Tm5mZXhPQzhOdmMxUVpzZW1wcEUydW1zQUVYODFqel9lQzFCLUxUQ01PY1M3OUF2WkdjNWpFVlNfdEw5YjFlaXBlSC1JLS1wb3ZWMVVKMTNRNmlzQ0xET05FNGRZc1FUbmRTelB5anhtb3JTQjgyWlFQNXc?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Florida",
-      "date": "2026-12-23T18:39:14+00:00"
-    },
-    {
-      "title": "Broward lawyer jailed in probe of livestreamed sexual abuse of Filipino children, cops say",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZnZMX2RpSF91WXRSNEM0Zk5ldmVsWjJmc2tzR2VIRWwyX19sbnhCWEhWeS1nMVRPRW9LMWlkRlhkOUxUWnVGMzNJWU96LTl2ZVNNN2tCbl9ZQnc0YUZNYzN1QjBzZTZLTlhIemJvM3F6SkpadHdYQmNuZWRJdFoyak9iWUczRWhOcGt3WmlYSHd5WnNvVGpnemx1TFYxMU1qM25sVTNJSmZBeEZJTC1wTTBQMkhMU3Y1NGhfRzQ5RjJmRlRWSy1menpIbF9UM1MxbUE?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Broward",
-      "date": "2026-12-23T18:32:14+00:00"
-    },
-    {
-      "title": "Miami-Dade woman threatened to post fake porn of lawyer in $300K extortion gambit, cops say",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcGdpUG9KY1R0a2pUM2YxUEhGUDhobTZkel90UHA1ZnJiTnZtMXNNNENaSjVBYUs0bUMtQXdJZUg5OVN4T2daSVdTTFo4VmNoSjZZV1Ffd2ROQXJaQ2tJNDlCZnM4T2N0akR0UzZvZEMzakd3XzRoQ25paGNXSTNLT2JDa3liZ3hfY2tWS2pfdzVmMjJLOXpWQzg5anZGU0tFZ1ZIa0VtZ3BuVHhySGVvQ0ZqVHlSeGswODZ0OFRCQXd1bDVKUFZfRk4yaktJZXNXR1E?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-23T16:10:46+00:00"
-    },
-    {
-      "title": "Unsolved 2001 murder of Floral City veteran remains open in Brooksville, detectives searching for answers",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObTNka01GSmZGYkljVFBZcmtST1NNbC1CRlhDbFJMUVI0VFpiVDN2ZkR2aGFRVTRQT2dHZEZOa2MxYTZQUndDVGpsOG42YTRZOTdwQ2xkSnlPQU94SWJ6OFlXa0ZVU0hnZGJLVGRRWjNTaUJtQmRWRUVEX0F5RlZ6clI1bjdlc0tHM1F1VlZROEZMZ0JOY2FuWTZxb1fSAaIBQVVfeXFMUDNoZmw1YjRUNlAzVFhVbTVXNDNUZVlZbFhmVXh3U2txc1pmd2V0Z2JNMW93ckJvNXVLY05rdTNQMjktT3ZlRkFBMEREWlItM2pkZVdQRHgxal9fNnJ0OTREWjhhRzViUkFJNnNEZmJkR2tJRUhFOG9oa1dlOHJVWDRyQV80U0VxaEREZ2tKUUtobmpKcjNwczN4QkM5X2tmVVFn?oc=5",
+      "title": "Former Lake Wales non-profit founder accused of spending ministry funds on Las Vegas trips",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV2IxeFhWLU5zYXB2Wnc0WmNwSTAwdW5LZHAwQXM4ck5Ub19VMVc2aGVhUXFDSlpCUE9KVUVlMExsMXZ1eTQ5TV9YZVFiNHE4RjBzZGEzZHp4UjJrbmtmVEgwV0JLYTlsZzZhbHpFbHI5QjVNNE5vTlVSU3VhVG5CRVc0LV9sR0FfTVhzemp3SDdub25aaGNWdGhHZTZNYUZhNi1ERzlVNm5CYXFHYURfMTVya1AzUdIBuwFBVV95cUxNMkVkZjgtQmYzS0VxVnJmclRZeGVaa2RVbmVwUEpVOXNBbXFqdWxLajg5dGs1bnpSNGRfMGN0QWljMTZwdzhOaEdHTmpSZHpGMjVuZW80Y21hNzlQZlVtdjBlenBmRll3SS1yU09BM083aGVqMFRMTGtiUVVTZ1VHcFZSa2ZsMmdfUXJ5QkI1bFZTOEFZd2JLRl9XdnBVakVKQzBOR1VnRkllNkpXSVExZG9aLXBkRmdsWlFZ?oc=5",
       "source": "FOX 13 Tampa Bay",
       "place": "Tampa",
-      "date": "2026-12-23T14:40:42+00:00"
+      "date": "2026-12-23T22:39:13+00:00"
     },
     {
-      "title": "2 orphaned Florida panthers have new lease on life at Florida zoo",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeGNqRU5oWkl6QV9lUWVrVmI2dGkwTW1CLVNzOWRFdXRDLVpjUzFRdG4tNEZDckZrMngyTDg1Y0J1RkxuU003N29RYkhZbnBTUHRUT0dSMHp6SU4wMGV0OGFYLTd2aF9rbEtkdlQ2THc3TnNHM3V1clAwQ1NjbzJ4SDRiS1JyUTFPZDVrc0pHVFpYTWxJbmNwbklhZFRxaTl4TXfSAacBQVVfeXFMTlhnMWtEM042MGdXYkRlcmJFRW5BZDdxVXBpSWkyb0FEMDgtdTlpZG9valBSdy1YTFJWZEpDamk0aGlvbzZiY1VqRTdPZXNOYklXU0dQUHZrMGtaRWtiN0lyNGdhRHI5WC1CbEJGRkJKYW5xRjdfMkNlRVpONnVCeWpTR0Q2eTljZnJCcFBZaGF2UFNEaVY5aWJmYllNQWpvNlhLNHg5clE?oc=5",
-      "source": "WFLA",
-      "place": "Florida",
-      "date": "2026-12-23T13:51:22+00:00"
-    },
-    {
-      "title": "Ares Scores $85M for Upscale Tampa Project",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTV1Nmw3NXpZSzY3bWRsMmREMW5ZQXFIMXVZS1JJN2duUWI4NkctaXltQVJHNFpZQ1k2NkpPOHRqUG0xMnRJM2lZWlhuZUZ0OG1vMGtYamJRQWZMWTBCZEFoVW9iVzBOeUNOREV3enhUZjlJVjVULTZtVnp5czN5MGpldmJidw?oc=5",
-      "source": "Multi-Housing News",
-      "place": "Tampa",
-      "date": "2026-12-23T13:35:00+00:00"
-    },
-    {
-      "title": "Twenty Sixth & 2nd Wynwood Residences Tops Out at 2600 NW 2nd Avenue in Miami",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGtQMmg1R3VhZzAxRVVWMnRKczdxekZnZ2p0QTMzWUo5YVJBSkVhMXp3YlNnMVF2RXc4aDR5OFZNZW1xUGNPOVFDZFZ3Mi0xeDRoUVplU21DZ3dfaGJTenNPSFN1NkFpdmFmZEFpcGFsMm5CaXBjVzN3bDhMSVZTbzJkWXE2RU9EcHF4b1I1dWMydkhkalNNb3dvbDFrSHhwcy1ZcTM4NDN2NUlIRm11amYtWQ?oc=5",
-      "source": "Florida YIMBY",
-      "place": "Miami",
-      "date": "2026-12-23T13:00:16+00:00"
-    },
-    {
-      "title": "Holiday season travel ramps up at MIA and FLL in South Florida; feds expect records",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM2oyYW4zZzRUeGxrUy1ubS1sWjV4S2FmZ1FTSTE3Sm8xbzYtT2pPWm9rc25meHU0N3B5cG1uUURzNzBVTEVpWGhCaFphT0MxVHNjM3UxWTdrc2N4bWF5M21mbGdvZEJHemI1SnEzSnRidGRYRlZVN0xwV3hncUh3bkJHcFFtQnpqZ256Rl90V3ZGNFk2ODg3WFEtM0VvWVBvTkFYLUlGd2xfNklNZ1RURTF3ZmFRM29tbW1hVW9MVkQ?oc=5",
+      "title": "South Florida malls see influx of holiday shoppers as Christmas nears",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUVDWTZuOWhMcFBoREdydDRHZ1VLTUlkSmJtLVFGRlRTdllXbmc3eURmaXBwV2lWdlgtMjVuNzctOWFrcnVndGRoN29BcU5LemMwUjd6VzBWa1ZlZFB1a3ptaUpVaW1US2VhemQ5cndZYnAwSTQ2dWhTeF9ESzZscm9OaER1SHlxck9PemJFRDh4c3JjNXFmLWlhZVFYVmRVVzJqQUhYcGE3VlN0NnQzdnVqcy1Zak0?oc=5",
       "source": "Local 10 Miami",
       "place": "Florida",
-      "date": "2026-12-23T12:31:43+00:00"
+      "date": "2026-12-23T22:16:27+00:00"
     },
     {
-      "title": "Florida woman arrested, accused of zip-tying puppies' tails and selling them on Facebook Marketplace",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnRYbmRJVWlBcm1LbWdWUWlSMFpvZFRMaUFJZ3ZsSFdhSlRmYV9wS1o0VDk3QlR6OHluRWpGMGNMTVYwRUpFQ3hHcmhVS1lYRnladmdDQ1cyUUpOcGlGcXZMSjhnRUZVV0lpSVdJcnQwZjlOS1UzbVFhQ0RMS25NVEV1ZDJrUmh6QVlkRzZR0gGTAUFVX3lxTE9ENjhuRmhxVFNuakdaQ2hIUzY5UTBZWDhsQ0dFSWt6STYwT21PTG9PNVlHbDNUbV9RbHAxWS1ORWRnaXh3dVNVNXVaSE9qYzZhTHFKdWltb3hseXpsYWF0WTViUzdUNG5ESnVhQW41cFFoZ2gwblU1eWQ3dHFJVmJjX3RQNGNtNExqRUp1Y0lURzBoVQ?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Florida",
-      "date": "2026-12-23T11:56:20+00:00"
-    },
-    {
-      "title": "Christmas Day morning temperatures to lower to 50s in South Florida",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMUxydUIwWGdUcjlmaDY5NGxzMDBxM1dZU3V4WHZ5VDRDaFVOYWZqOXNraUpUcEJCYVZFQmZlN2E2emlocTFNT1hUWktXS29XUHh0MTRkb180SVd2ZHFNYkswd21YZ0w2ZERhMU5WaVVHdXlCU2dpUUF3dWU1R3d1OHVUaG04d2tjZzkzcU5tQTNvZHMxb0RMd19ZQ29VM0JTajBGWUxGc0FPMlpEemhYSw?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Florida",
-      "date": "2026-12-23T11:39:18+00:00"
-    },
-    {
-      "title": "Police: Man wounded during shooting in Fort Lauderdale",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTVYUUtNdEFieEUxVjl1YWpPNmw4WVIwa0RQdHRSRVBXcDVMdlNGUnBwNUtuSDZacGJZSWt4TVY4X1pmLTlJemFjSnhTYlVrZl95dEgxTGpPbkxUTUVpWEN5QzA5NFl4MjR4a0xGS28yXzJFbTVHQzRHNk1iN21sWHRncmtQUEs0R0t4U19jZURIaGZYY0FkeXl2bDZ4WXlab1U4?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Fort Lauderdale",
-      "date": "2026-12-23T11:14:41+00:00"
-    },
-    {
-      "title": "Police: Man hospitalized after being shot inside Miami apartment building",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmE1ZlJHSkswdEppS3dzSkRvTkF0MW01S1JXeURNMGxwY3ZTNGFna0RITXRyZDRJd2s4aUxJY0J3WllXWG5JVTlNX2ZUY0o5UUJCXzFOWmlqejVQUkFYWldsM3VYbGZSaHVQYTdUUmVpQ2xIR2pYdDFXdFdhYkJwNWFlQWR0V2FESmcyY2hqcFlRUVBoWTVqZ05XTjd2WjZKNGJKTlFrRFN2cmZJWWhlRjE0dUdsYVRIbHZN?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-23T04:13:08+00:00"
-    },
-    {
-      "title": "Man rushed to hospital after being shot inside Miami apartment building",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1dZRjlybTZUWGlhYWgybm5oTk5jdUlmWUlheG03c2p2ci1DczZ1dkRlSE9Mb2lmWHFfRFMzdTllZU9zQXo0ZlphMmxCSUlSaDhtN196eUFmdVpHSDVaWjNFQkI4X01FSGczNzN0d0tLR1RoNld3UmVqT1dIakJtT2F3ME5aOFhxbEVocXQ1dk5JSFR4QUNHNDV2eURRRmRVeEM2ekF5b3cwQTJjMEFTWWJOQ1RDNHhNblNrT0RnblkwQQ?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-23T04:08:39+00:00"
-    },
-    {
-      "title": "Hudson stabbing: Woman hospitalized after argument escalates, man detained",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHhDU2EyYkplX3hLQUVLVUtYVnhHT05GYWxoSWgzTjVZbG1idWx1TzNiNGt0Zm4weGlpZWViOVJaZ2ViMy1nU3dUdy1UX0MxYjQxcFhodkh0cDI4MXd6VEF4Y0M1ZnBQbDRtcFVvVXA2bDVWZkhvSktfb3plbEFaajRKTWJQMUdPS2wyQmpvY3B4QXBLR1gxOXBfZVplRlBrTnRJdW1B0gGrAUFVX3lxTE0yRE42UXZ1QTh3aTNnNWUzMXlSZ3ByMW1QUm5iMnhYWTIwSHN2TV9US29QLVVJMDhrOWVLbVB3a01xZW9yc1NnUTdKbDAyZnRzQU9KeWNXdm8wbXk0NGlUMmVjQ3lYTE1CZ01iRlFXTlJmNHgtejZ4dGFyZ0RqTzF0WU51QzFtVnBURFh2SFNYSXR6Nk16UDZla2g2dDNOMkhJNlJmSkNIbTctVQ?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Tampa",
-      "date": "2026-12-23T04:00:14+00:00"
-    },
-    {
-      "title": "\u2018Jackass\u2019 Star Bam Margera arrested in Florida on DUI charge: Reports",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TQVI4Y2NkOEVvQTRraUhyUlpveFJSVmR5MnEzc2hwLThMT1N4R205QVRTVnpoYlZCWjIyRTh2U2NVdUZNbW1mM1lYblpFb3hiellmZWtsSGFVWWxORjVlcy1EQzdodnNrOGNieXc5WkJQRmNiME5DRGVReEpveDjSAYQBQVVfeXFMTzFqLUlvdFRPbUV1UlVHbHJ4SVVIY2FXOXBSQzN0VnRkRGQtRzZhSGJQdzNtNUFDQWpNOTNCRHpPYkhIQUQ4X1R1YURnS0NRdmtsclppNkd5ZS02MXpUX1RQX19FZGxUWi10M0pXNjVoZXJJcEpmel91T1VGYUQwOHBaaXN1?oc=5",
-      "source": "WFLA",
-      "place": "Florida",
-      "date": "2026-12-23T02:10:45+00:00"
-    },
-    {
-      "title": "JSO seeks help identifying man who tried to sexually assault woman on St. Augustine Road",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0cxbm9PYWNaM2xtd2JyT3BWZWpOUUluaHBwLUVlckVTUGNvRWkwWlZyeEtZcGFvWHlMWV80Yk13cVFPOTRpbEdqOFhiVWEzcmlPNDFiUWhKLWRYY0U4Mmw3aVlYMXFtLWZvWExiNFhIZEJsZU54LWppTGdPMmdZNko0ZFZLTTZUcnI5TXcyam9kMlhZWVdKNURSTjFWVk5IUGw5YkJwSEYwNDBCSUZldy1fYUR1b3NCR2VWWEFraEIxQWJtVUNTdVhxWnhUVTRM?oc=5",
-      "source": "News4JAX",
-      "place": "St. Augustine",
-      "date": "2026-12-23T00:39:18+00:00"
-    },
-    {
-      "title": "Police: Video shows suspect use jacket to try to strangle officer in Miami Beach",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPclRKdVZHRDAxN1RlZzFmMW45RkVLd0NDdXhqSlVMY3lKRm1OeEgzX1VXSnc1ZlF1NVlnX1ZsZFNIWHU2bndYdk5fN25jUjhfdHlaN242Y1p5OWtwRzJvMDByMGNyQjg3QW10NWFNQnE2aUNtcDViN3J5MzB5TG1saV9SZnZwYVlkSUg0NzlCeFgyNUxWVV9RSjV6YjF5Q1FxZjNkV3lKWk51aTZIUUdOc21IVUEza2phZ1VxRVVJZktnNUwy?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Miami",
-      "date": "2026-12-23T00:27:15+00:00"
-    },
-    {
-      "title": "Hillsborough County offers lawn redesign rebates",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWNlNXYyZHZrWi0xZWlaRDl4ekhVM2t4UGN4T0tFZWpKN1pvRXA5NEN6bmlwcndsWlVRNTk5LUdKb013ZVFZNnZueks0ZzN2by1jc1NiZUdrZzh6azZ6WnpaVi1JMFBsaGlEU2pqLUNDMkRtSTlLMkpNTU1OYXR2STFoVm1nRG1ORFoxMElFMTNqV3BieUFITkRBd2UweFRmb1pCWVpxbjM1a0hVMk8yeg?oc=5",
-      "source": "Bay News 9",
-      "place": "Hillsborough",
-      "date": "2026-12-23T00:23:00+00:00"
-    },
-    {
-      "title": "Jacksonville holiday events make schedule adjustments amid severe weather forecast",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1ZwTnlCMGdIT1d4RmNjS2NVaDM0TmdKaHQ3eFNnX1p2SlpkY2J1WkpUSzNrV3NoTGJqS0oyS1oyUGRMdGdVT1dIbUJqdENpX0dBTFBJcTBBaDZZVUg4YjRHdy1hUHJpWm5qQWdqV1RDVzN5RWFrNm9RdzY2NkkzTmZhREZ5TVlvOW5MdnFEdkhHdFRnM3o4QU85V3VUdVlEdmZwNlpVZU5ybkl3SmtRUDNfME1CSlZKa3BhRW5BZ0ExOFhWYU9ReTNB?oc=5",
+      "title": "Jacksonville family celebrates baby\u2019s 1st birthday, \u2018heartversary\u2019 with toy drive",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOVRCQWU0UG9FOUNSQ2tJSHMtVmFKZ21iQlNWclRBODdNM2VQMmcwcHJHRldObDFqNjhFT0RQenVURFRTYnlGSUdveXRjYzFzaUd2Um1hWUt4b3ZBTkNfdE15SnV5cEhSUVViQzZ0T2Rlb2NJVDZPNndKSktwbWl0LTV3aTFFTTRkWWlBdzh4U3RkV3JZM0dXNWJrS3FxaFhTb2tFX3M3VmkxcmFZVm5CbU9RZ2ZoMEJSQnpHQmJUSzdGdm5ub21jSg?oc=5",
       "source": "News4JAX",
       "place": "Jacksonville",
-      "date": "2026-12-22T23:28:41+00:00"
+      "date": "2026-12-23T21:27:10+00:00"
     }
   ]
 }
