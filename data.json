@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T11:39:04.535115+00:00",
+  "updated": "2026-12-30T11:36:57.580394+00:00",
   "rates": [
     {
       "name": "Fed funds target (upper)",
       "value": 4.25,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "monthAgo": 4.0
     },
     {
@@ -16,20 +16,20 @@
     {
       "name": "SOFR",
       "value": 4.22,
-      "date": "2026-12-24",
-      "monthAgo": 3.95
+      "date": "2026-12-28",
+      "monthAgo": 4.03
     },
     {
       "name": "5-year Treasury",
-      "value": 4.86,
-      "date": "2026-12-24",
-      "monthAgo": 4.65
+      "value": 4.87,
+      "date": "2026-12-28",
+      "monthAgo": 4.76
     },
     {
       "name": "10-year Treasury",
       "value": 5.04,
-      "date": "2026-12-24",
-      "monthAgo": 4.85
+      "date": "2026-12-28",
+      "monthAgo": 4.93
     },
     {
       "name": "30-year mortgage avg",
@@ -38,181 +38,5 @@
       "monthAgo": 7.21
     }
   ],
-  "news": [
-    {
-      "title": "Death investigation underway at North Fort Myers home",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLWQwMDlXV0NONFctc3NLNUFYVUZKaXJJcllERWI2b3VwQmxGVkZodWR6QS1JVnZKN2wzdlBZb0lVUkV5dHY0NzhTeGZpTV9YYjJxWWFuWnM1dFNxRkF1dEtvNUNKcm1CVmhCQjNQUE1UZml1ZGpXa0NNdFZOVGM0ai1pLTBmeGYxcEx6MEN0MU1oR3d3S2JHR05jNXkyV1FodUVYeHQxTEhVRlBpN0JJQjNPUU5vTTNvWlQtY242YUVXbzkycjNEdDNjNS14UQ?oc=5",
-      "source": "WINK News",
-      "place": "Fort Myers",
-      "date": "2026-12-29T10:09:12+00:00"
-    },
-    {
-      "title": "Jacksonville District 11 Councilman Raul Arias won\u2019t seek re-election",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlRkSVhuWDU3UXJydTlGdnBCanV2U0dsc2NYdFExVkN5SjFKVFdTUnpMREptRTZ4TWZjckRQRzdOSEozN0JON0xPTXJsV2NjMGZJLU4teHFSOWMzNXM2SW0wS2RWbU1uWEE2SnBhMzBEcnNDV3hrckdaWU5ZTlVPYkxoeVhBNXBpRHktZENYOXg2QWYxRVlUcVIwUWxMOGQzR3VieEhrM21qNFg2QUdraHFtVU5Samc?oc=5",
-      "source": "News4JAX",
-      "place": "Jacksonville",
-      "date": "2026-12-29T03:24:50+00:00"
-    },
-    {
-      "title": "WATCH: Florida deputy pays for woman\u2019s gas after pump malfunction leaves her stranded",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejBJYThpekZVVXVoVEdlQ1lTYlhqX29JR0FFOFI3NENVWjZYWV96SFNmbFZ5LW1pSlNTbkJHRHdTX0FIcU1KYXVxVGhkeURYQzFmWEVXeEI0VWotU0ZSbkFZMGNMc3pmSVUxZm1NaFZSejFnTHpuNXVNYnJjQ3BDeTdaVVA3NnBpRUlIYXBzU0tJeTNaU0I1QVBpNW9wLWNuWElOZi1VNFVTa2VDOGxxUVhWb1BOTmJlcWfSAb8BQVVfeXFMT216RmFQYzZwM19jclZERThuZ0pVMVJkSEdRcXNwb09fVTlweVR0NlVXMlA5bEE0Z0JoU1M3eTUtem9wT2xkcEZXdEZYWVJiUEVrc2ViVkJ3YzhodDlXaEJqWjM5TzZ3MHNRUV9nTS10VDd6RzRBeUt2VV9BT0RZSk5ROTlIVDF3YWZvQXBRc09rVXEwNjZpdlVkLThLTU1GcnpjNU5PYXVBQk5uNG5GQ2R6T3NhblhGaEVRRC0xeDQ?oc=5",
-      "source": "WFLA",
-      "place": "Florida",
-      "date": "2026-12-29T02:47:52+00:00"
-    },
-    {
-      "title": "Jacksonville rally draws Cuban Americans backing strikes, protesters calling for peace",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeklBdVFmVXIxd3pIMXNJZWlSXzFITTFxZ1N6dG1UZnVWLXNza1NvaThxdmRoWlVJSW45c1lGUFpnVk56TW1uT3NWRFVDR2llMDQ0cFF1RXMzcm9iNk0xWXpSTDJTSjgzUzBNblAzcjdCX2M0OEtGSUdPcHNsLUgwbklZSFEyZ2VqMmFCQWdtN0dUczVES2p1X2NENW1XTjNSWVRrSUhiVXB4cDlpOUstQXlSMHgwbWdJWmllTGNMVmY1Vk9MRUxLdHlKWVNMZw?oc=5",
-      "source": "News4JAX",
-      "place": "Jacksonville",
-      "date": "2026-12-29T01:55:34+00:00"
-    },
-    {
-      "title": "JSO investigating after teen shot at Jacksonville apartment complex",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVk0NjJXQlAyQTlfWERpWm5mLWh3R2M3aWpyTzVrbkVjeFVQVmxmTDJlcERHLU5ya2RmaGtzUkY3c0FzeGNPYTNWNUNReTNoZkgzSlZibmpvVnpOdkpSRWpNNVg2ZnFyR0ExamJYcW5mZEIxX1lzM2N6OHAyYnQ3NzhvWVJqRDdMaG1HS0lBVl9vYnNUZVUwdTlBb29uUnNsNWM0dnhLd18tSWtEcGRqT201Tzd4QQ?oc=5",
-      "source": "News4JAX",
-      "place": "Jacksonville",
-      "date": "2026-12-29T01:02:03+00:00"
-    },
-    {
-      "title": "Newly elected Pasco County school board member arrested on DUI charges: court docs",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObXlWa0toVnNsSHBxUjRyRGdxcjc1ZFRDOTV5TDB4RjZYTG0tNTF4Yl82NERseG1sbVFqR0ZySmhuU3lJUUhfcnRiMmtHdmgyeU9zUE9lcUhtV1lpQkF5MVMzVDMyX2ZOREZpM3lUNU5HSllyX2gtLTY3SVRwZmxnV2E0ZVgxOTFjODQxUmJvbngzYlViMmIzcERsc2hmNWZQUFN6QlcxRWR2NVBYZ0xVaUMyUi1lamlfdG9EVUdn0gHDAUFVX3lxTE1jTWJudG9lOUM4Y05MZWFWaURuanlyYWdRZjlPU0M1ZTRib3pkNFpNQlBlczFmdjV3eHpadmEzbWZCemZ2amlZZHpqWmZ0aE5kQk53UWRfNlpTNHRpcVcydEdWQVBjb3o4ZnNmU0M5NnhxX3Z4T3N6dzBHT2lqaFBFdmQzNnlGc2F2UmRTY042cUVBUFpNZktQanpzOHN3N293amU5VkVGcHY0b1JoSTFIVGNBUEhfWEk2ZXNiNDM3cWQwVQ?oc=5",
-      "source": "WFLA",
-      "place": "Pasco",
-      "date": "2026-12-29T00:39:09+00:00"
-    },
-    {
-      "title": "Florida affordable housing: Gov.-elect Byron Donalds pitches permitting reform",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTJQbnNrbEdyZEN1bVlsX0hLLTBmZnFZNmI0d001dzdZWDJpenowZ3pXRGM5VmlGWEVzZlRLN0N0THAzUnVZbTNfWkdMdVF5TER0NlJxQ3gwRF9uekY4UWhYV2l1Mk5NZlhGY3RMdjFwazhjZFhHaHB2RWIzU2h4Q2dNWkpCcWVTekxKWUllbWlLekczcU1YWlRNMlJ5OWpjOWtNVkhXSERhZ0nSAbABQVVfeXFMT1dZWUJVOS1uNFFsYktTTGpfM3A4bnB0RV9XeG80YllCbWU4cUhsTmhlMTZNcmwtN0dSY01NcEV3RDkyMHBYVFpIWmJzQkpoTE0yOVVhOENJZTRGYUtYdGZBYnNYcnVLNXo4cURnUl9NYVVfSlVIV2NKYlhYbzhEMEROZU0wMi1kcjdzLVlWUTJFc2RlSUE5RTZ4YWtjaTNqdW1xRjVrZnNhMGdfNU5KckM?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Florida",
-      "date": "2026-12-28T23:37:58+00:00"
-    },
-    {
-      "title": "Florida\u2019s property-tax plan kicks off this week. Here\u2019s everything to know",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDJtbS05T3FHNGczeXdWWXMzR2JibkhHTDhvZVlqTnFHOHZESGZzSzczbFVCX1JCNlkxa2Z3WGJzRlhJbGZpMi0zZllXams4ZWttNldOX0lrTlB2cTJ6MG9LR3FjNUVVLWRxU18tOV81MnBOaGpod293b3AyeXgtanNEdDlKcTl4YkZzRjhTWjdXRGVyMENGcWFyNE9WMG8wT1BnSlFKdER0aWd5b3RkZVJUeFBWaUxNZ0Fj?oc=5",
-      "source": "News4JAX",
-      "place": "Florida",
-      "date": "2026-12-28T23:18:09+00:00"
-    },
-    {
-      "title": "Security Event At Miami Airport Causes Ground Stop: FAA",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmdNQ09aQ0lNWkd0OVpJaWRlQWlfNVpyd3FqNmpRYnVqT3piZFlNUDJjU3BFODRBVE5LMGJmcUgwOXlUcHVvNXVGSVZpeHh0RkJ2TEhSQmROWXdmLWFzOExfVHJXdmxnanlDT0NkQnZmSWVGZEFWam5tZGJJSkNOdzU2TmhxNFBUelln0gGgAUFVX3lxTE1NOUdXQWp0N2pCRHJPelBuOVhOa0tXR296VFczMTd3NlJwcmFweDhrcnZwUFlPVWpyVVJHVTFHUmd2UVJobmF5cTNzQnE1ZE1nUnRuYzRtOF94UWVSLVMwSXZGNkFzbFNobnQtak5HSWk3Q2h1QXNnZjBXYWpxRjBabFpodm9aMUtqSzU1NFFNbkNJeU9LRGZBNTNDdFQxQlg?oc=5",
-      "source": "Patch",
-      "place": "Miami",
-      "date": "2026-12-28T22:37:06+00:00"
-    },
-    {
-      "title": "Polk County DUI arrest: Riverview woman caught going 110 mph on I-4",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDhIaWt0X3VZS0MzX1N1a1VmSHJLS2VESGlfTTVYTWJqVG4zVWtUVkUzaFd5YjRzX1hqenlYeUgtdnRVT25mQVlZVXR2dEtaTWc5eUdqVWlJRHo5dGZReHdzNE5yN19kMUROY2p0bFJWYVpnVjBQQjZGNjBJQVdYMGFIZEpIa0hRak1RUjh3X21ZemhSU0hXUE9B0gGfAUFVX3lxTE53eUctNzBFMDdUVXQ2TmJmTUVkdnY3ME9aVTJka1NCdnJxbWlmRDRZLVdVRHpoUk5XQmk3WFliUlZETGhRTkRIdHR2ZktoOTE5MjFVUU9WODUtWm1kczA5dHc0VWE1QkVHN2R3NExxTzJEaGE0OWlnQU11UUJWZlVUaWxsaURmWDEycEtPTjVhR3RYN3g5Sk5SLVF1S1pPTQ?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Polk",
-      "date": "2026-12-28T21:48:25+00:00"
-    },
-    {
-      "title": "Florida Keys sheriff tells residents to monitor Cuba situation after US strike on shipyard",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmZKbU01dmU1b2E3VkhYLXBkTkxvMlJQNGN0T3BmTkV3RDdNSllHWWkzRzFFdUw0OGRENTNKV05IakhQYUZOODhZRFNEQjM5WVhYXzIxQ3J0QTQtakxHdG9lTUM3am9keTBSeVlzRDZqSWtTSHN2Z3VDSDNsSGQtN28xcjZsT1A3azhIaHFRMEZDUGxmOGMwaEY3VWZTSzJVeXpHQUlyX0Z4ZGNWX1JYNnZQZW9aMW11WDBRQkRYclcxU03SAcgBQVVfeXFMT1JzV0FGeGhucHZjazcwbENzcHU4dC1PZkF3aHVOVFhURkdvYk1NXzdIallJaFVWMmhJYnRWQ3BBcGtHanBNVER4bFF3dS1zTUM1VEEtLUhfT1g4NGNicDNOZkh2dEFERzBSeE56My1PMFE5OTVwQ2NtbFhSS0p5SVdvS2lkQnIwUzluNGN4VFJyN0ZyWEZrVURXQjRYZ0RjTzZ1QlQxMlFRa1NyYXlUT0MwbW9IQ2pvSmY5Q29ZckNkZ1Jrc1NDa1Y?oc=5",
-      "source": "WFLA",
-      "place": "Florida",
-      "date": "2026-12-28T21:42:48+00:00"
-    },
-    {
-      "title": "Cape Coral apartment cleared after possible gas exposure call",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUTA0TFNlWjhPaFpMVUx5bkFUS21GUVRqQkNfNkstN0pRZ3UydU9EUHVQQnlyLThBQ1FmaEw2a081UHIxU2JDV0dkZnFoWWIwa3N5bGtMTjJXTnZ1Z2I4Z2hMNmJiczJRZG42d2QzYlF4bHU5bXV5bXpLaG0xeU5XOEtnNlhfTS1kWkRRaFFBVjJEaks3NmJ3NXRzTS1Mb2RWdGQ3dTZkb3VhT2tpcEVRSGIwRW9zNlktTkVucDFjVlgyMTJYOXZuajdvWm1iZjd6YUVscFpHdl8zUzBsdGc?oc=5",
-      "source": "WINK News",
-      "place": "Cape Coral",
-      "date": "2026-12-28T21:11:00+00:00"
-    },
-    {
-      "title": "Naples ex-city supervisor arrested in $405K fraud case",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdGJ2NVNCYkFKVjVJMjBpM3lZYnU0REV6cDBOTEQ2dUc3c2dpblIwbHlwU0NHN2loRVVST09yMkZNLVQ1TEczazZjSXd3elc2TUhsNUlkZ0FFcHdnNVhld0JPamMySFN5ZGNuT2FCZ0xxdGlQQ0g3SWtaNUJTQVlZMko2Q1RuSDBrRnI2eXdDcGl1c000RFEyOHRqRGRMVVhFRzVxTlhobklWb21WTEJEMW1RRFFWc0dfSC1wSWd3UjBOaXNHenQ5ZVpjUFFpV1A4UVUzbnRXYmc?oc=5",
-      "source": "WINK News",
-      "place": "Naples",
-      "date": "2026-12-28T20:49:00+00:00"
-    },
-    {
-      "title": "Jacksonville\u2019s Cuban community reacts to U.S. strike on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmxHYkdEcjRlMUdZTkRYdmt3U0Fhc2RZU0IwSHM4RnFZS1Q4WEVVaTB6MTY4REVpbFZFNUd1cEdySDNoaC1DOWFIa1I0MXdldmkxTnFyajJqbjN4YXgyUVh6MjFKR0djSy0weWhqYmFSOTlFWldvdjRNWHpZMVZPWVlsSWlPZFJXQW5EcUg1aVpLYkFoUzVmdC1HaUpSS3hJdUxIMDhrck0?oc=5",
-      "source": "News4JAX",
-      "place": "Jacksonville",
-      "date": "2026-12-28T19:51:20+00:00"
-    },
-    {
-      "title": "Mother, 3 Children Killed In St. Pete Apartment Stabbing Identified By Police",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbmM1SWxncG5SQ0dRczJ3UlFmeUIwZkl2cm43MzUzUWFsY3A5bDk0SHZseVZRd0RHQjllOE5TWnoyUGphMV9pUmZLRlZXTXNlSVVQS250bWRkQmUtZzE1c1ZxaEpiMVgweGpBN2IyRzExeHl1VjdHdDVIQXd0bEQyR3J2X2pHSmlRSjZGM0RtS01QdENpSWY5TW5MOTFuTWxCQjJITNIBvgFBVV95cUxPd0pKeVFNNmkwTXVxdzYzOURNdm1obm1wcDhSVEp1Qi1kUDFaYTBKY0o0TnF3YmVfWVhaeUhrU1J6U3ZQOWt1bV9ObVJlTkgzTEI1NjkyTlJHcU03dDdYYVhhQXBFZzRUcDcwX21qbzYtOGd3cGZJRG4zdl9XWEEwOEZfUWMyX2dldE1xQzlBVmpmTGQ1LUVTZzNxaFNGZ3hpcTdjMUx3MnQzczBVMnMwWHFzR0g0RFlWMWk1LUFB?oc=5",
-      "source": "Patch",
-      "place": "St. Pete",
-      "date": "2026-12-28T18:56:57+00:00"
-    },
-    {
-      "title": "Police provide update on four killed, including three children, in stabbing in Florida apartment",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORDZvWURrYlNiaXJMWGhQYnpJMDJDdlJsOENrTHV2ZjdRbVNsc3FtOHlKbVRXOHpqNTA1MDlnbWdTY2Jja1U1aTlSNW5FNVpNY0RLNzdYbWY1X3N6QjFoaWYzMUJxbVh0NnFLRm9GbF9fRkdvUW9sS1ByaEVoNi1jSWo0TFRYTUJRYzN2WG9yaElmREhQakdWTWlsdlpQekxFdHk0UGp1b1d5b1Z1LVl6R2c3cU9DbmRJU1Z0M19rTVNKRGtIeTJHZ3QtQkVlNElvXzdNWmN4Q1liel9QaGhIbVZkaWhRVEI0YVNSbGhITi1sX3NDcTdxOVZoYXpYYUg2WjhiQTM0b01CaVQ3?oc=5",
-      "source": "WINK News",
-      "place": "Florida",
-      "date": "2026-12-28T17:03:00+00:00"
-    },
-    {
-      "title": "St. Petersburg quadruple stabbing: Police name slain mother, 3 kids as accused suspect fights for his life",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdm1iM0pYa2V5RUh1cjJRNTg1Sm05QTRiUHZhSTZaeGlxYWhKenI0dFEyOFJlc2NpeDlnQ2kxZGotbks2dzBKZFVTZDlZSjFjSFVOX0M4blUyX2lFaWpEenBSaVlPX014cUtuak5BRG1qbXFlb1NQYlI3elczTkYtd01OOFJFd0ZNMnJhb0tUTW4wclV5MEFKUWxKdTQ0eE12dnhEal9DNURxUW_SAbABQVVfeXFMUDRYbGdjdHZWRUpDVUQ3MkdWc3RwZjVwMFVfbmtvS0ZERDdoaVBoMVVDWG5Wc0hPbHN4aG54cjVKcXFlWklfUzFpNkNUS3BKcjc1cE94RUFjeWVnZ0oxWThyOWJtLWZ6ZXlBZ0NYYWVVd0FmWnFybFZ2MHFkWlZ6OExmMkw0QXUwelFfb0d2aUYzaEtoSEV2N2UyQ1ZJM3l5OTJwUm03UklzZXFkdE55Wm4?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "St. Petersburg",
-      "date": "2026-12-28T17:00:35+00:00"
-    },
-    {
-      "title": "Miami Firm Buys Rocky Point Office Tower for $38.85M",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mM05aa1l2OGNORE5uaFAydTdKd053b21LclczTkFid1NxUDN0NWhLMGJqaWQ3X2IxUnlLTlk2ZzVEWFBJM29NM0gwYjRPTkRxOV9CX2lVR0xONWpiTVlmcXlfLUJWdw?oc=5",
-      "source": "Tampa Bay Business & Wealth",
-      "place": "Miami",
-      "date": "2026-12-28T16:15:42+00:00"
-    },
-    {
-      "title": "Northeast Florida, Southeast Georgia politicians react to US strikes on Cuban naval shipyard",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNWRDcHlCVWxqQnA4bk1lcGxBT2NjYzg0cXJnU2ZnLUpORlZfZjlZaW1KenJ2WVlVbW15LVR4WUdNU0Y5VGU3RU41WGNMNWhGSUI1R2Eyd21jd2FoN1VWaFh6NmtCRzFETDBvWFdxekI2NzB2cl8wUjRkS092VlVJVEdFR2otSTVCWFBFd1VMQ0pOUmdkWFliNjJvazdDTl9odWVscE5iSXpKS3VNd2Jnejh0LWRGSi1nNkNjbU1FLTdsUzBmaGt5X3Y5MmVpR2QzSW1sdmhn?oc=5",
-      "source": "News4JAX",
-      "place": "Florida",
-      "date": "2026-12-28T16:01:33+00:00"
-    },
-    {
-      "title": "St. Pete police identify 3 children, mom stabbed to death at apartment complex",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3RUZVRZVmVUV0RFenA2T0F3MVJxNUhBaDFxY3lYMThoU3VnQTUxRTRVSTNVRVVVckVfX3RkNDc4VDhEb2ZIcXQwUGwyNTFRdndBWHRFTXVKRGlnZzVqVTIyb296aFZLMlRESkFCdmFVRHJuMndTVDVpT1RBUWVyNTlnSWl2Unk3ODdZV0wtTU00dzBuU2p2TFJqTk3SAaIBQVVfeXFMTnU1Y2hFcnlYNURfOHcwQVpSZGJzbV9sVEN3RWdQRWt0T0VBeEdQWnZVRXY3emgyelJ5NXNCN25pMllUci1zOEFVR0JtQWVhVTZJX1dPOHhqZklmd0wwVkFkbFVzYzRmODFxQS1USVhIUmdHcWVpRzc3cE91NUt5VUw0aFQ5LUo2QnZ4RC1PYXRWdFZSS0g3ZFl0LVFiYmcwNXJB?oc=5",
-      "source": "WFLA",
-      "place": "St. Pete",
-      "date": "2026-12-28T15:58:49+00:00"
-    },
-    {
-      "title": "Developer Plans to Demolish Telemundo\u2019s Tampa Offices",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LdWRDSF9VSWxiX0hyUU5zMEhxZlRubEljNmZyRTFHbFdrNEZFSEZTVmFKWFRUclJhZko3VWtpeGFIa05VQllaQWowQWkyQXV5cmJVMUZUUDQxUzBreElFem9iT21Dc2dRQkE?oc=5",
-      "source": "Tampa Bay Business & Wealth",
-      "place": "Tampa",
-      "date": "2026-12-28T15:44:41+00:00"
-    },
-    {
-      "title": "Woman turns self in to face charge for deadly July hit-and-run in Fort Lauderdale, police say",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY2VaMjUxZUdLUHU0alJqbno1andBM3h2WXN4MG8zY3lsZjVUSmhDdUlQX2xVRG5xczllVW9IdmtHeXRnT0tjbGtTUklnNUhTNEN0RmxtTGszUXQtSGoyUjBzMHp0V1Y4dExFZU1vbXZYLVpqWkJfbzZLRE5feVAxcUNXMUlBQTJwSDJ2SWJpaXJQWnJkd0Fodld2cG1ZXzluTUMzZG5nVmIzaXhGY3E1OFUyd1paelAtRGJnczNkOFd1SGFLZ3E5dVFCeTNMRXRRYk1hRUZ3?oc=5",
-      "source": "Local 10 Miami",
-      "place": "Fort Lauderdale",
-      "date": "2026-12-28T15:38:06+00:00"
-    },
-    {
-      "title": "Tampa's Cuban community celebrates, protests U.S. strikes on Havana naval shipyard",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY3lrYW9heUpjbWNXSWNnMWlvcXZGcjdDYlBsVUR2bmF0al9VSjQxdEpieVpJWnZTT2FYUlhiU1JibU1obERLUGw3ZHNMdDV6VC1mX1F2bEdOcDBYT3g3cm0yS3QzQU5wajFjcmNRb0xhN0Y1UDhJekl4aUgtRnFnMWo5SklkbXdfZlVQRzNBX3B6VDVNLTMtb09pWGRKejDSAaQBQVVfeXFMUGhDOUh5X2x4clhGYU00WmxfWS12XzgzcXc1WjAzSFBLb1F2MzdKdnloSVpGVjBmTVI4bG1ETG5RMnV1MEhKZjFZUmZDVm1JRGxRdndaa0tYMlhodWFMM0QwVHNQUUxBcDNqU3gtNWNnTno4QTVWa3JsMlRHZmpoRG03UmZqTVQ5SE5RSXN5c0QtUjV6MW5xWWNrdDA1bHZkbDRYS0w?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Tampa",
-      "date": "2026-12-28T15:15:06+00:00"
-    },
-    {
-      "title": "1 Dead, 1 Injured In Separate Sarasota Shootings: Police",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUYtdGFwUFpxQjQ4UjRMdHFzQ3pXd0NHSkVEazlVZUtLc25QNHBHZFNXVElHTXlfMXZIcFZXNEpuSnNwYVREVjFmSGhtMWJVYlAyRjVDWEJrWW9lM1ROMHdpTGJGbHd4RzVWbDFxOWpDaVplQkVWRmRVeER5QldZUUR1YWpEMUtYZU1hWEswWdIBpAFBVV95cUxNUnd6ZDU3YW5nZEVETGlIVndsVVYxZ2x5UFNNSE9tdXpsSjgzczJWbjUtdzh3VkFxNEtTRVpDdFZ0Z0xLZmJiSC12aC1kbWlLNV9EVEtyaW5qYjJ1QThiQVJhX2wyWHYxZk5DMnJCb215ZHBmRmc4MXlTWUJMTFJTU3dkUkhNbkI1bnBnZ3lDYmU1UWNWcjlnNnVOdFl0Q2VTY3AxMQ?oc=5",
-      "source": "Patch",
-      "place": "Sarasota",
-      "date": "2026-12-28T14:54:29+00:00"
-    },
-    {
-      "title": "Driver kills 2 in Polk County head-on crash, runs home and takes his own life: PCSO",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmFBZGpmaDEzeGNSWjZRMGYtVnFMblNkMjF2aXFhc1NRSXZEdG0tQWJHZzc1Sm4tV2d3dXMtbnpnUnZfYklEa3d5bURVOGVYeXd2NnBkOUE0b09KZmtvSkZZa2xOWUlITDVFc195RXdFRmdqNExDYWR0TkQ3UDBBUFcwVDI5THN4QWdaakowVi1tWDcwdGRrX1c0ZlhiRHhVa2pzRHpWcmZ1Vkc5UmZnZdIBtgFBVV95cUxNSXBlODJwajBJc3lsM2xUeXBESlprVU1IRmhjMlktZVFUTWFkOGtDMkhRQkh3eGo2MjBUTWttVzJ4VER5R0tMdE1Wdk9vX203ZlhyZk1sNS01SXR6YW9pMUw5dW4xdHZ4c2ZyLVBCQ2VBSHg0NG9QVlZwQ2gzNFlSd05NN21iV2hJNm53UlplTTBkbEJ3LWxiSnVKczVvX3JMelJPcmdSQWtRdEZ5cEVZWHJsUlBBQQ?oc=5",
-      "source": "FOX 13 Tampa Bay",
-      "place": "Polk",
-      "date": "2026-12-28T14:45:00+00:00"
-    }
-  ]
+  "news": []
 }
